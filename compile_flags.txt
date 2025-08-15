@@ -1,0 +1,5 @@
+-c
+-Wall
+-Wextra
+-I/home/the_bananae/Git/Search-Engine/src/include
+-DUSE_PTHREAD

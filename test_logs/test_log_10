@@ -1,0 +1,3977 @@
+
+========================================
+	Test test_http.c
+
+Success
+
+========================================
+	Test boilerplate_test.c
+
+Success
+
+========================================
+	Test test_json_read.c
+
+
+Thu Mar  6 21:46:15 2025: DEBUG (src/lib/json.c:461): STARTING CALL
+	src: 'This is not vali' | off: 0 | size: 23
+
+Thu Mar  6 21:46:15 2025: DEBUG (src/lib/json.c:461): STARTING CALL
+	src: '[ "I have an unt' | off: 1 | size: 34
+Thu Mar  6 21:46:15 2025: DEBUG (src/lib/json.c:389): in parseArr
+	src: ' "I have an unte' | off: 1 | size: 33
+Thu Mar  6 21:46:15 2025: DEBUG (src/lib/json.c:191): in parseVal
+	src: '"I have an unter' | off: 2 | size: 32
+Thu Mar  6 21:46:15 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'I have an unterm' | off: 3 | size: 31
+Thu Mar  6 21:46:15 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ' | off: 32 | size: 31
+	res (count == 2):
+		{ type: 3, off: 32, len: 29, size: 1 }
+		{ type: 0, off: 0, len: 0, size: 0 }
+	pinfo: { status: 0, line: 1, col: 32, off: 32, tab: 1 }
+
+Thu Mar  6 21:46:15 2025: DEBUG (src/lib/json.c:461): STARTING CALL
+	src: '{ "I also": "hav' | off: 65 | size: 42
+Thu Mar  6 21:46:15 2025: DEBUG (src/lib/json.c:285): in parseObj
+	src: ' "I also": "have' | off: 1 | size: 41
+Thu Mar  6 21:46:15 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'I also": "have a' | off: 2 | size: 39
+Thu Mar  6 21:46:15 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ': "have an unter' | off: 9 | size: 39
+	res (count == 2):
+		{ type: 3, off: 9, len: 7, size: 1 }
+		{ type: 0, off: 0, len: 0, size: 0 }
+	pinfo: { status: 0, line: 1, col: 9, off: 9, tab: 1 }
+Thu Mar  6 21:46:15 2025: DEBUG (src/lib/json.c:191): in parseVal
+	src: '"have an untermi' | off: 10 | size: 30
+Thu Mar  6 21:46:15 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'have an untermin' | off: 11 | size: 29
+Thu Mar  6 21:46:15 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ' | off: 38 | size: 29
+	res (count == 3):
+		{ type: 3, off: 38, len: 27, size: 1 }
+		{ type: 0, off: 0, len: 0, size: 0 }
+		{ type: 0, off: 0, len: 0, size: 0 }
+	pinfo: { status: 0, line: 1, col: 38, off: 38, tab: 1 }
+
+Thu Mar  6 21:46:15 2025: DEBUG (src/lib/json.c:461): STARTING CALL
+	src: '[ "This is valid' | off: 79 | size: 25
+Thu Mar  6 21:46:15 2025: DEBUG (src/lib/json.c:389): in parseArr
+	src: ' "This is valid ' | off: 1 | size: 24
+Thu Mar  6 21:46:15 2025: DEBUG (src/lib/json.c:191): in parseVal
+	src: '"This is valid j' | off: 2 | size: 23
+Thu Mar  6 21:46:15 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'This is valid js' | off: 3 | size: 22
+Thu Mar  6 21:46:15 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ]' | off: 22 | size: 22
+	res (count == 2):
+		{ type: 3, off: 22, len: 19, size: 1 }
+		{ type: 3, off: 38, len: 27, size: 1 }
+	pinfo: { status: 0, line: 1, col: 22, off: 22, tab: 1 }
+Thu Mar  6 21:46:15 2025: DEBUG (src/lib/json.c:436): exiting parseArr
+	src: '' | off: 46 | size: 24
+	res (count == 2):
+		{ type: 2, off: 1, len: 1, size: 2 }
+		{ type: 3, off: 22, len: 19, size: 1 }
+	pinfo: { status: 0, line: 1, col: 46, off: 46, tab: 1 }
+On index 0
+Assertion (file build/tests_src_out/test_json_read.c, line 80) failed (1 operator_eq 0)
+
+Failure
+
+========================================
+	Test test_memory.c
+
+Success
+
+========================================
+	Conclusions
+
+1 out of
+ 4 tests failed
+
+========================================
+	Test test_http.c
+
+Success
+
+========================================
+	Test boilerplate_test.c
+
+Success
+
+========================================
+	Test test_json_read.c
+
+
+Thu Mar  6 21:54:17 2025: DEBUG (src/lib/json.c:461): STARTING CALL
+	src: 'This is not vali' | off: 0 | size: 23
+
+Thu Mar  6 21:54:17 2025: DEBUG (src/lib/json.c:461): STARTING CALL
+	src: '[ "I have an unt' | off: 1 | size: 34
+Thu Mar  6 21:54:17 2025: DEBUG (src/lib/json.c:389): in parseArr
+	src: ' "I have an unte' | off: 1 | size: 33
+Thu Mar  6 21:54:17 2025: DEBUG (src/lib/json.c:191): in parseVal
+	src: '"I have an unter' | off: 2 | size: 32
+Thu Mar  6 21:54:17 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'I have an unterm' | off: 3 | size: 31
+Thu Mar  6 21:54:17 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ' | off: 32 | size: 31
+	res (count == 2):
+		{ type: 3, off: 3, len: 29, size: 1 }
+		{ type: 0, off: 0, len: 0, size: 0 }
+	pinfo: { status: 0, line: 1, col: 32, off: 32, tab: 1 }
+
+Thu Mar  6 21:54:17 2025: DEBUG (src/lib/json.c:461): STARTING CALL
+	src: '{ "I also": "hav' | off: 65 | size: 42
+Thu Mar  6 21:54:17 2025: DEBUG (src/lib/json.c:285): in parseObj
+	src: ' "I also": "have' | off: 1 | size: 41
+Thu Mar  6 21:54:17 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'I also": "have a' | off: 2 | size: 39
+Thu Mar  6 21:54:17 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ': "have an unter' | off: 9 | size: 39
+	res (count == 2):
+		{ type: 3, off: 2, len: 7, size: 1 }
+		{ type: 0, off: 0, len: 0, size: 0 }
+	pinfo: { status: 0, line: 1, col: 9, off: 9, tab: 1 }
+Thu Mar  6 21:54:17 2025: DEBUG (src/lib/json.c:191): in parseVal
+	src: '"have an untermi' | off: 10 | size: 30
+Thu Mar  6 21:54:17 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'have an untermin' | off: 11 | size: 29
+Thu Mar  6 21:54:17 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ' | off: 38 | size: 29
+	res (count == 3):
+		{ type: 3, off: 11, len: 27, size: 1 }
+		{ type: 0, off: 0, len: 0, size: 0 }
+		{ type: 0, off: 0, len: 0, size: 0 }
+	pinfo: { status: 0, line: 1, col: 38, off: 38, tab: 1 }
+
+Thu Mar  6 21:54:17 2025: DEBUG (src/lib/json.c:461): STARTING CALL
+	src: '[ "This is valid' | off: 79 | size: 25
+Thu Mar  6 21:54:17 2025: DEBUG (src/lib/json.c:389): in parseArr
+	src: ' "This is valid ' | off: 1 | size: 24
+Thu Mar  6 21:54:17 2025: DEBUG (src/lib/json.c:191): in parseVal
+	src: '"This is valid j' | off: 2 | size: 23
+Thu Mar  6 21:54:17 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'This is valid js' | off: 3 | size: 22
+Thu Mar  6 21:54:17 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ]' | off: 22 | size: 22
+	res (count == 2):
+		{ type: 3, off: 3, len: 19, size: 1 }
+		{ type: 3, off: 11, len: 27, size: 1 }
+	pinfo: { status: 0, line: 1, col: 22, off: 22, tab: 1 }
+Thu Mar  6 21:54:17 2025: DEBUG (src/lib/json.c:436): exiting parseArr
+	src: '' | off: 46 | size: 24
+	res (count == 2):
+		{ type: 2, off: 1, len: 1, size: 2 }
+		{ type: 3, off: 3, len: 19, size: 1 }
+	pinfo: { status: 0, line: 1, col: 46, off: 46, tab: 1 }
+On index 0
+Assertion (file build/tests_src_out/test_json_read.c, line 80) failed (1 operator_eq 0)
+
+Failure
+
+========================================
+	Test test_memory.c
+
+Success
+
+========================================
+	Conclusions
+
+1 out of
+ 4 tests failed
+
+========================================
+	Test test_http.c
+
+Success
+
+========================================
+	Test boilerplate_test.c
+
+Success
+
+========================================
+	Test test_json_read.c
+
+
+Thu Mar  6 21:55:34 2025: DEBUG (src/lib/json.c:461): STARTING CALL
+	src: 'This is not vali' | off: 0 | size: 23
+
+Thu Mar  6 21:55:34 2025: DEBUG (src/lib/json.c:461): STARTING CALL
+	src: '[ "I have an unt' | off: 1 | size: 34
+Thu Mar  6 21:55:34 2025: DEBUG (src/lib/json.c:389): in parseArr
+	src: ' "I have an unte' | off: 1 | size: 33
+Thu Mar  6 21:55:34 2025: DEBUG (src/lib/json.c:191): in parseVal
+	src: '"I have an unter' | off: 2 | size: 32
+Thu Mar  6 21:55:34 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'I have an unterm' | off: 3 | size: 31
+Thu Mar  6 21:55:34 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ' | off: 32 | size: 31
+	res (count == 1):
+		{ type: 3, off: 3, len: 29, size: 1 }
+	pinfo: { status: 0, line: 1, col: 32, off: 32, tab: 1 }
+
+Thu Mar  6 21:55:34 2025: DEBUG (src/lib/json.c:461): STARTING CALL
+	src: '{ "I also": "hav' | off: 65 | size: 42
+Thu Mar  6 21:55:34 2025: DEBUG (src/lib/json.c:285): in parseObj
+	src: ' "I also": "have' | off: 1 | size: 41
+Thu Mar  6 21:55:34 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'I also": "have a' | off: 2 | size: 39
+Thu Mar  6 21:55:34 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ': "have an unter' | off: 9 | size: 39
+	res (count == 1):
+		{ type: 3, off: 2, len: 7, size: 1 }
+	pinfo: { status: 0, line: 1, col: 9, off: 9, tab: 1 }
+Thu Mar  6 21:55:34 2025: DEBUG (src/lib/json.c:191): in parseVal
+	src: '"have an untermi' | off: 10 | size: 30
+Thu Mar  6 21:55:34 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'have an untermin' | off: 11 | size: 29
+Thu Mar  6 21:55:34 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ' | off: 38 | size: 29
+	res (count == 2):
+		{ type: 3, off: 11, len: 27, size: 1 }
+		{ type: 0, off: 0, len: 0, size: 0 }
+	pinfo: { status: 0, line: 1, col: 38, off: 38, tab: 1 }
+
+Thu Mar  6 21:55:34 2025: DEBUG (src/lib/json.c:461): STARTING CALL
+	src: '[ "This is valid' | off: 79 | size: 25
+Thu Mar  6 21:55:34 2025: DEBUG (src/lib/json.c:389): in parseArr
+	src: ' "This is valid ' | off: 1 | size: 24
+Thu Mar  6 21:55:34 2025: DEBUG (src/lib/json.c:191): in parseVal
+	src: '"This is valid j' | off: 2 | size: 23
+Thu Mar  6 21:55:34 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'This is valid js' | off: 3 | size: 22
+Thu Mar  6 21:55:34 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ]' | off: 22 | size: 22
+	res (count == 1):
+		{ type: 3, off: 3, len: 19, size: 1 }
+	pinfo: { status: 0, line: 1, col: 22, off: 22, tab: 1 }
+Thu Mar  6 21:55:34 2025: DEBUG (src/lib/json.c:436): exiting parseArr
+	src: '' | off: 46 | size: 24
+	res (count == 2):
+		{ type: 3, off: 3, len: 1, size: 1 }
+		{ type: 3, off: 11, len: 27, size: 1 }
+	pinfo: { status: 0, line: 1, col: 46, off: 46, tab: 1 }
+On index 0
+Assertion (file build/tests_src_out/test_json_read.c, line 79) failed (3 operator_eq 2)
+
+Failure
+
+========================================
+	Test test_memory.c
+
+Success
+
+========================================
+	Conclusions
+
+1 out of
+ 4 tests failed
+
+========================================
+	Test test_http.c
+
+Success
+
+========================================
+	Test boilerplate_test.c
+
+Success
+
+========================================
+	Test test_json_read.c
+
+
+Thu Mar  6 21:57:23 2025: DEBUG (src/lib/json.c:463): STARTING CALL
+	src: 'This is not vali' | off: 0 | size: 23
+
+Thu Mar  6 21:57:23 2025: DEBUG (src/lib/json.c:463): STARTING CALL
+	src: '[ "I have an unt' | off: 1 | size: 34
+Thu Mar  6 21:57:23 2025: DEBUG (src/lib/json.c:390): in parseArr
+	src: ' "I have an unte' | off: 1 | size: 33
+Thu Mar  6 21:57:23 2025: DEBUG (src/lib/json.c:191): in parseVal
+	src: '"I have an unter' | off: 2 | size: 32
+Thu Mar  6 21:57:23 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'I have an unterm' | off: 3 | size: 31
+Thu Mar  6 21:57:23 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ' | off: 32 | size: 31
+	res (count == 2):
+		{ type: 3, off: 3, len: 29, size: 1 }
+		{ type: 0, off: 0, len: 0, size: 0 }
+	pinfo: { status: 0, line: 1, col: 32, off: 32, tab: 1 }
+
+Thu Mar  6 21:57:23 2025: DEBUG (src/lib/json.c:463): STARTING CALL
+	src: '{ "I also": "hav' | off: 65 | size: 42
+Thu Mar  6 21:57:23 2025: DEBUG (src/lib/json.c:285): in parseObj
+	src: ' "I also": "have' | off: 1 | size: 41
+Thu Mar  6 21:57:23 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'I also": "have a' | off: 2 | size: 39
+Thu Mar  6 21:57:23 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ': "have an unter' | off: 9 | size: 39
+	res (count == 2):
+		{ type: 3, off: 2, len: 7, size: 1 }
+		{ type: 0, off: 0, len: 0, size: 0 }
+	pinfo: { status: 0, line: 1, col: 9, off: 9, tab: 1 }
+Thu Mar  6 21:57:23 2025: DEBUG (src/lib/json.c:191): in parseVal
+	src: '"have an untermi' | off: 10 | size: 30
+Thu Mar  6 21:57:23 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'have an untermin' | off: 11 | size: 29
+Thu Mar  6 21:57:23 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ' | off: 38 | size: 29
+	res (count == 3):
+		{ type: 3, off: 11, len: 27, size: 1 }
+		{ type: 0, off: 0, len: 0, size: 0 }
+		{ type: 0, off: 0, len: 0, size: 0 }
+	pinfo: { status: 0, line: 1, col: 38, off: 38, tab: 1 }
+
+Thu Mar  6 21:57:23 2025: DEBUG (src/lib/json.c:463): STARTING CALL
+	src: '[ "This is valid' | off: 79 | size: 25
+Thu Mar  6 21:57:23 2025: DEBUG (src/lib/json.c:390): in parseArr
+	src: ' "This is valid ' | off: 1 | size: 24
+Thu Mar  6 21:57:23 2025: DEBUG (src/lib/json.c:191): in parseVal
+	src: '"This is valid j' | off: 2 | size: 23
+Thu Mar  6 21:57:23 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'This is valid js' | off: 3 | size: 22
+Thu Mar  6 21:57:23 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ]' | off: 22 | size: 22
+	res (count == 2):
+		{ type: 3, off: 3, len: 19, size: 1 }
+		{ type: 3, off: 11, len: 27, size: 1 }
+	pinfo: { status: 0, line: 1, col: 22, off: 22, tab: 1 }
+Thu Mar  6 21:57:23 2025: DEBUG (src/lib/json.c:438): exiting parseArr
+	src: '' | off: 46 | size: 24
+	res (count == 2):
+		{ type: 2, off: 1, len: 1, size: 1 }
+		{ type: 3, off: 3, len: 19, size: 1 }
+	pinfo: { status: 0, line: 1, col: 46, off: 46, tab: 1 }
+On index 0
+Assertion (file build/tests_src_out/test_json_read.c, line 80) failed (1 operator_eq 0)
+
+Failure
+
+========================================
+	Test test_memory.c
+
+Success
+
+========================================
+	Conclusions
+
+1 out of
+ 4 tests failed
+
+========================================
+	Test test_http.c
+
+Success
+
+========================================
+	Test boilerplate_test.c
+
+Success
+
+========================================
+	Test test_json_read.c
+
+
+Thu Mar  6 21:58:23 2025: DEBUG (src/lib/json.c:463): STARTING CALL
+	src: 'This is not vali' | off: 0 | size: 23
+
+Thu Mar  6 21:58:23 2025: DEBUG (src/lib/json.c:463): STARTING CALL
+	src: '[ "I have an unt' | off: 0 | size: 34
+Thu Mar  6 21:58:23 2025: DEBUG (src/lib/json.c:390): in parseArr
+	src: ' "I have an unte' | off: 0 | size: 33
+Thu Mar  6 21:58:23 2025: DEBUG (src/lib/json.c:191): in parseVal
+	src: '"I have an unter' | off: 1 | size: 32
+Thu Mar  6 21:58:23 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'I have an unterm' | off: 2 | size: 31
+Thu Mar  6 21:58:23 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ' | off: 31 | size: 31
+	res (count == 2):
+		{ type: 3, off: 2, len: 29, size: 1 }
+		{ type: 0, off: 0, len: 0, size: 0 }
+	pinfo: { status: 0, line: 1, col: 32, off: 31, tab: 1 }
+
+Thu Mar  6 21:58:23 2025: DEBUG (src/lib/json.c:463): STARTING CALL
+	src: '{ "I also": "hav' | off: 64 | size: 42
+Thu Mar  6 21:58:23 2025: DEBUG (src/lib/json.c:285): in parseObj
+	src: ' "I also": "have' | off: 0 | size: 41
+Thu Mar  6 21:58:23 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'I also": "have a' | off: 1 | size: 39
+Thu Mar  6 21:58:23 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ': "have an unter' | off: 8 | size: 39
+	res (count == 2):
+		{ type: 3, off: 1, len: 7, size: 1 }
+		{ type: 0, off: 0, len: 0, size: 0 }
+	pinfo: { status: 0, line: 1, col: 9, off: 8, tab: 1 }
+Thu Mar  6 21:58:23 2025: DEBUG (src/lib/json.c:191): in parseVal
+	src: '"have an untermi' | off: 9 | size: 30
+Thu Mar  6 21:58:23 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'have an untermin' | off: 10 | size: 29
+Thu Mar  6 21:58:23 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ' | off: 37 | size: 29
+	res (count == 3):
+		{ type: 3, off: 10, len: 27, size: 1 }
+		{ type: 0, off: 0, len: 0, size: 0 }
+		{ type: 0, off: 0, len: 0, size: 0 }
+	pinfo: { status: 0, line: 1, col: 38, off: 37, tab: 1 }
+
+Thu Mar  6 21:58:23 2025: DEBUG (src/lib/json.c:463): STARTING CALL
+	src: '[ "This is valid' | off: 78 | size: 25
+Thu Mar  6 21:58:23 2025: DEBUG (src/lib/json.c:390): in parseArr
+	src: ' "This is valid ' | off: 0 | size: 24
+Thu Mar  6 21:58:23 2025: DEBUG (src/lib/json.c:191): in parseVal
+	src: '"This is valid j' | off: 1 | size: 23
+Thu Mar  6 21:58:23 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'This is valid js' | off: 2 | size: 22
+Thu Mar  6 21:58:23 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ]' | off: 21 | size: 22
+	res (count == 2):
+		{ type: 3, off: 2, len: 19, size: 1 }
+		{ type: 3, off: 10, len: 27, size: 1 }
+	pinfo: { status: 0, line: 1, col: 22, off: 21, tab: 1 }
+Thu Mar  6 21:58:23 2025: DEBUG (src/lib/json.c:438): exiting parseArr
+	src: '' | off: 45 | size: 24
+	res (count == 2):
+		{ type: 2, off: 0, len: 1, size: 1 }
+		{ type: 3, off: 2, len: 19, size: 1 }
+	pinfo: { status: 0, line: 1, col: 46, off: 45, tab: 1 }
+On index 0
+On index 1
+Assertion (file build/tests_src_out/test_json_read.c, line 80) failed (2 operator_eq 3)
+
+Failure
+
+========================================
+	Test test_memory.c
+
+Success
+
+========================================
+	Conclusions
+
+1 out of
+ 4 tests failed
+
+========================================
+	Test test_http.c
+
+Success
+
+========================================
+	Test boilerplate_test.c
+
+Success
+
+========================================
+	Test test_json_read.c
+
+
+Thu Mar  6 21:58:38 2025: DEBUG (src/lib/json.c:463): STARTING CALL
+	src: 'This is not vali' | off: 0 | size: 23
+
+Thu Mar  6 21:58:38 2025: DEBUG (src/lib/json.c:463): STARTING CALL
+	src: '[ "I have an unt' | off: 0 | size: 34
+Thu Mar  6 21:58:38 2025: DEBUG (src/lib/json.c:390): in parseArr
+	src: ' "I have an unte' | off: 0 | size: 33
+Thu Mar  6 21:58:38 2025: DEBUG (src/lib/json.c:191): in parseVal
+	src: '"I have an unter' | off: 1 | size: 32
+Thu Mar  6 21:58:38 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'I have an unterm' | off: 2 | size: 31
+Thu Mar  6 21:58:38 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ' | off: 31 | size: 31
+	res (count == 2):
+		{ type: 3, off: 2, len: 29, size: 1 }
+		{ type: 0, off: 0, len: 0, size: 0 }
+	pinfo: { status: 0, line: 1, col: 31, off: 31, tab: 1 }
+
+Thu Mar  6 21:58:38 2025: DEBUG (src/lib/json.c:463): STARTING CALL
+	src: '{ "I also": "hav' | off: 64 | size: 42
+Thu Mar  6 21:58:38 2025: DEBUG (src/lib/json.c:285): in parseObj
+	src: ' "I also": "have' | off: 0 | size: 41
+Thu Mar  6 21:58:38 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'I also": "have a' | off: 1 | size: 39
+Thu Mar  6 21:58:38 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ': "have an unter' | off: 8 | size: 39
+	res (count == 2):
+		{ type: 3, off: 1, len: 7, size: 1 }
+		{ type: 0, off: 0, len: 0, size: 0 }
+	pinfo: { status: 0, line: 1, col: 8, off: 8, tab: 1 }
+Thu Mar  6 21:58:38 2025: DEBUG (src/lib/json.c:191): in parseVal
+	src: '"have an untermi' | off: 9 | size: 30
+Thu Mar  6 21:58:38 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'have an untermin' | off: 10 | size: 29
+Thu Mar  6 21:58:38 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ' | off: 37 | size: 29
+	res (count == 3):
+		{ type: 3, off: 10, len: 27, size: 1 }
+		{ type: 0, off: 0, len: 0, size: 0 }
+		{ type: 0, off: 0, len: 0, size: 0 }
+	pinfo: { status: 0, line: 1, col: 37, off: 37, tab: 1 }
+
+Thu Mar  6 21:58:38 2025: DEBUG (src/lib/json.c:463): STARTING CALL
+	src: '[ "This is valid' | off: 78 | size: 25
+Thu Mar  6 21:58:38 2025: DEBUG (src/lib/json.c:390): in parseArr
+	src: ' "This is valid ' | off: 0 | size: 24
+Thu Mar  6 21:58:38 2025: DEBUG (src/lib/json.c:191): in parseVal
+	src: '"This is valid j' | off: 1 | size: 23
+Thu Mar  6 21:58:38 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'This is valid js' | off: 2 | size: 22
+Thu Mar  6 21:58:38 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ]' | off: 21 | size: 22
+	res (count == 2):
+		{ type: 3, off: 2, len: 19, size: 1 }
+		{ type: 3, off: 10, len: 27, size: 1 }
+	pinfo: { status: 0, line: 1, col: 21, off: 21, tab: 1 }
+Thu Mar  6 21:58:38 2025: DEBUG (src/lib/json.c:438): exiting parseArr
+	src: '' | off: 45 | size: 24
+	res (count == 2):
+		{ type: 2, off: 0, len: 1, size: 1 }
+		{ type: 3, off: 2, len: 19, size: 1 }
+	pinfo: { status: 0, line: 1, col: 45, off: 45, tab: 1 }
+On index 0
+On index 1
+Assertion (file build/tests_src_out/test_json_read.c, line 80) failed (2 operator_eq 3)
+
+Failure
+
+========================================
+	Test test_memory.c
+
+Success
+
+========================================
+	Conclusions
+
+1 out of
+ 4 tests failed
+
+========================================
+	Test test_http.c
+
+Success
+
+========================================
+	Test boilerplate_test.c
+
+Success
+
+========================================
+	Test test_json_read.c
+
+
+Thu Mar  6 21:59:11 2025: DEBUG (src/lib/json.c:463): STARTING CALL
+	src: 'This is not vali' | off: 0 | size: 23
+
+Thu Mar  6 21:59:11 2025: DEBUG (src/lib/json.c:463): STARTING CALL
+	src: '[ "I have an unt' | off: 0 | size: 34
+Thu Mar  6 21:59:11 2025: DEBUG (src/lib/json.c:390): in parseArr
+	src: ' "I have an unte' | off: 0 | size: 33
+Thu Mar  6 21:59:11 2025: DEBUG (src/lib/json.c:191): in parseVal
+	src: '"I have an unter' | off: 1 | size: 32
+Thu Mar  6 21:59:11 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'I have an unterm' | off: 2 | size: 31
+Thu Mar  6 21:59:11 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ' | off: 31 | size: 31
+	res (count == 2):
+		{ type: 3, off: 2, len: 29, size: 1 }
+		{ type: 0, off: 0, len: 0, size: 0 }
+	pinfo: { status: 0, line: 1, col: 31, off: 31, tab: 1 }
+
+Thu Mar  6 21:59:11 2025: DEBUG (src/lib/json.c:463): STARTING CALL
+	src: '{ "I also": "hav' | off: 64 | size: 42
+Thu Mar  6 21:59:11 2025: DEBUG (src/lib/json.c:285): in parseObj
+	src: ' "I also": "have' | off: 0 | size: 41
+Thu Mar  6 21:59:11 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'I also": "have a' | off: 1 | size: 39
+Thu Mar  6 21:59:11 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ': "have an unter' | off: 8 | size: 39
+	res (count == 2):
+		{ type: 3, off: 1, len: 7, size: 1 }
+		{ type: 0, off: 0, len: 0, size: 0 }
+	pinfo: { status: 0, line: 1, col: 8, off: 8, tab: 1 }
+Thu Mar  6 21:59:11 2025: DEBUG (src/lib/json.c:191): in parseVal
+	src: '"have an untermi' | off: 9 | size: 30
+Thu Mar  6 21:59:11 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'have an untermin' | off: 10 | size: 29
+Thu Mar  6 21:59:11 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ' | off: 37 | size: 29
+	res (count == 3):
+		{ type: 3, off: 10, len: 27, size: 1 }
+		{ type: 0, off: 0, len: 0, size: 0 }
+		{ type: 0, off: 0, len: 0, size: 0 }
+	pinfo: { status: 0, line: 1, col: 37, off: 37, tab: 1 }
+
+Thu Mar  6 21:59:11 2025: DEBUG (src/lib/json.c:463): STARTING CALL
+	src: '[ "This is valid' | off: 78 | size: 25
+Thu Mar  6 21:59:11 2025: DEBUG (src/lib/json.c:390): in parseArr
+	src: ' "This is valid ' | off: 0 | size: 24
+Thu Mar  6 21:59:11 2025: DEBUG (src/lib/json.c:191): in parseVal
+	src: '"This is valid j' | off: 1 | size: 23
+Thu Mar  6 21:59:11 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'This is valid js' | off: 2 | size: 22
+Thu Mar  6 21:59:11 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ]' | off: 21 | size: 22
+	res (count == 2):
+		{ type: 3, off: 2, len: 19, size: 1 }
+		{ type: 3, off: 10, len: 27, size: 1 }
+	pinfo: { status: 0, line: 1, col: 21, off: 21, tab: 1 }
+Thu Mar  6 21:59:11 2025: DEBUG (src/lib/json.c:438): exiting parseArr
+	src: '' | off: 45 | size: 24
+	res (count == 2):
+		{ type: 2, off: 0, len: 1, size: 1 }
+		{ type: 3, off: 2, len: 19, size: 1 }
+	pinfo: { status: 0, line: 1, col: 45, off: 45, tab: 1 }
+On index 0
+On index 1
+Assertion (file build/tests_src_out/test_json_read.c, line 81) failed (19 operator_eq 23)
+
+Failure
+
+========================================
+	Test test_memory.c
+
+Success
+
+========================================
+	Conclusions
+
+1 out of
+ 4 tests failed
+
+========================================
+	Test test_http.c
+
+Success
+
+========================================
+	Test boilerplate_test.c
+
+Success
+
+========================================
+	Test test_json_read.c
+
+
+Thu Mar  6 22:00:25 2025: DEBUG (src/lib/json.c:463): STARTING CALL
+	src: 'This is not vali' | off: 0 | size: 23
+
+Thu Mar  6 22:00:25 2025: DEBUG (src/lib/json.c:463): STARTING CALL
+	src: '[ "I have an unt' | off: 0 | size: 34
+Thu Mar  6 22:00:25 2025: DEBUG (src/lib/json.c:390): in parseArr
+	src: ' "I have an unte' | off: 0 | size: 33
+Thu Mar  6 22:00:25 2025: DEBUG (src/lib/json.c:191): in parseVal
+	src: '"I have an unter' | off: 1 | size: 32
+Thu Mar  6 22:00:25 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'I have an unterm' | off: 2 | size: 31
+Thu Mar  6 22:00:25 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ' | off: 31 | size: 31
+	res (count == 2):
+		{ type: 3, off: 2, len: 28, size: 1 }
+		{ type: 0, off: 0, len: 0, size: 0 }
+	pinfo: { status: 0, line: 1, col: 31, off: 31, tab: 1 }
+
+Thu Mar  6 22:00:25 2025: DEBUG (src/lib/json.c:463): STARTING CALL
+	src: '{ "I also": "hav' | off: 64 | size: 42
+Thu Mar  6 22:00:25 2025: DEBUG (src/lib/json.c:285): in parseObj
+	src: ' "I also": "have' | off: 0 | size: 41
+Thu Mar  6 22:00:25 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'I also": "have a' | off: 1 | size: 39
+Thu Mar  6 22:00:25 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ': "have an unter' | off: 8 | size: 39
+	res (count == 2):
+		{ type: 3, off: 1, len: 6, size: 1 }
+		{ type: 0, off: 0, len: 0, size: 0 }
+	pinfo: { status: 0, line: 1, col: 8, off: 8, tab: 1 }
+Thu Mar  6 22:00:25 2025: DEBUG (src/lib/json.c:191): in parseVal
+	src: '"have an untermi' | off: 9 | size: 30
+Thu Mar  6 22:00:25 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'have an untermin' | off: 10 | size: 29
+Thu Mar  6 22:00:25 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ' | off: 37 | size: 29
+	res (count == 3):
+		{ type: 3, off: 10, len: 26, size: 1 }
+		{ type: 0, off: 0, len: 0, size: 0 }
+		{ type: 0, off: 0, len: 0, size: 0 }
+	pinfo: { status: 0, line: 1, col: 37, off: 37, tab: 1 }
+
+Thu Mar  6 22:00:25 2025: DEBUG (src/lib/json.c:463): STARTING CALL
+	src: '[ "This is valid' | off: 78 | size: 25
+Thu Mar  6 22:00:25 2025: DEBUG (src/lib/json.c:390): in parseArr
+	src: ' "This is valid ' | off: 0 | size: 24
+Thu Mar  6 22:00:25 2025: DEBUG (src/lib/json.c:191): in parseVal
+	src: '"This is valid j' | off: 1 | size: 23
+Thu Mar  6 22:00:25 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'This is valid js' | off: 2 | size: 22
+Thu Mar  6 22:00:25 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ]' | off: 21 | size: 22
+	res (count == 2):
+		{ type: 3, off: 2, len: 18, size: 1 }
+		{ type: 3, off: 10, len: 26, size: 1 }
+	pinfo: { status: 0, line: 1, col: 21, off: 21, tab: 1 }
+Thu Mar  6 22:00:25 2025: DEBUG (src/lib/json.c:438): exiting parseArr
+	src: '' | off: 45 | size: 24
+	res (count == 2):
+		{ type: 2, off: 0, len: 1, size: 1 }
+		{ type: 3, off: 2, len: 18, size: 1 }
+	pinfo: { status: 0, line: 1, col: 45, off: 45, tab: 1 }
+On index 0
+On index 1
+Assertion (file build/tests_src_out/test_json_read.c, line 81) failed (18 operator_eq 23)
+
+Failure
+
+========================================
+	Test test_memory.c
+
+Success
+
+========================================
+	Conclusions
+
+1 out of
+ 4 tests failed
+
+========================================
+	Test test_http.c
+
+Success
+
+========================================
+	Test boilerplate_test.c
+
+Success
+
+========================================
+	Test test_json_read.c
+
+
+Thu Mar  6 22:00:40 2025: DEBUG (src/lib/json.c:463): STARTING CALL
+	src: 'This is not vali' | off: 0 | size: 23
+
+Thu Mar  6 22:00:40 2025: DEBUG (src/lib/json.c:463): STARTING CALL
+	src: '[ "I have an unt' | off: 0 | size: 34
+Thu Mar  6 22:00:40 2025: DEBUG (src/lib/json.c:390): in parseArr
+	src: ' "I have an unte' | off: 0 | size: 33
+Thu Mar  6 22:00:40 2025: DEBUG (src/lib/json.c:191): in parseVal
+	src: '"I have an unter' | off: 1 | size: 32
+Thu Mar  6 22:00:40 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'I have an unterm' | off: 2 | size: 31
+Thu Mar  6 22:00:40 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ' | off: 31 | size: 31
+	res (count == 2):
+		{ type: 3, off: 2, len: 28, size: 1 }
+		{ type: 0, off: 0, len: 0, size: 0 }
+	pinfo: { status: 0, line: 1, col: 31, off: 31, tab: 1 }
+
+Thu Mar  6 22:00:40 2025: DEBUG (src/lib/json.c:463): STARTING CALL
+	src: '{ "I also": "hav' | off: 64 | size: 42
+Thu Mar  6 22:00:40 2025: DEBUG (src/lib/json.c:285): in parseObj
+	src: ' "I also": "have' | off: 0 | size: 41
+Thu Mar  6 22:00:40 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'I also": "have a' | off: 1 | size: 39
+Thu Mar  6 22:00:40 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ': "have an unter' | off: 8 | size: 39
+	res (count == 2):
+		{ type: 3, off: 1, len: 6, size: 1 }
+		{ type: 0, off: 0, len: 0, size: 0 }
+	pinfo: { status: 0, line: 1, col: 8, off: 8, tab: 1 }
+Thu Mar  6 22:00:40 2025: DEBUG (src/lib/json.c:191): in parseVal
+	src: '"have an untermi' | off: 9 | size: 30
+Thu Mar  6 22:00:40 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'have an untermin' | off: 10 | size: 29
+Thu Mar  6 22:00:40 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ' | off: 37 | size: 29
+	res (count == 3):
+		{ type: 3, off: 10, len: 26, size: 1 }
+		{ type: 0, off: 0, len: 0, size: 0 }
+		{ type: 0, off: 0, len: 0, size: 0 }
+	pinfo: { status: 0, line: 1, col: 37, off: 37, tab: 1 }
+
+Thu Mar  6 22:00:40 2025: DEBUG (src/lib/json.c:463): STARTING CALL
+	src: '[ "This is valid' | off: 78 | size: 25
+Thu Mar  6 22:00:40 2025: DEBUG (src/lib/json.c:390): in parseArr
+	src: ' "This is valid ' | off: 0 | size: 24
+Thu Mar  6 22:00:40 2025: DEBUG (src/lib/json.c:191): in parseVal
+	src: '"This is valid j' | off: 1 | size: 23
+Thu Mar  6 22:00:40 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'This is valid js' | off: 2 | size: 22
+Thu Mar  6 22:00:40 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ]' | off: 21 | size: 22
+	res (count == 2):
+		{ type: 3, off: 2, len: 18, size: 1 }
+		{ type: 3, off: 10, len: 26, size: 1 }
+	pinfo: { status: 0, line: 1, col: 21, off: 21, tab: 1 }
+Thu Mar  6 22:00:40 2025: DEBUG (src/lib/json.c:438): exiting parseArr
+	src: '' | off: 45 | size: 24
+	res (count == 2):
+		{ type: 2, off: 0, len: 1, size: 1 }
+		{ type: 3, off: 2, len: 18, size: 1 }
+	pinfo: { status: 0, line: 1, col: 45, off: 45, tab: 1 }
+On index 0
+On index 1
+On index 2
+Assertion (file build/tests_src_out/test_json_read.c, line 79) failed (3 operator_eq 0)
+
+Failure
+
+========================================
+	Test test_memory.c
+
+Success
+
+========================================
+	Conclusions
+
+1 out of
+ 4 tests failed
+
+========================================
+	Test test_http.c
+
+Success
+
+========================================
+	Test boilerplate_test.c
+
+Success
+
+========================================
+	Test test_json_read.c
+
+
+Thu Mar  6 22:01:42 2025: DEBUG (src/lib/json.c:463): STARTING CALL
+	src: 'This is not vali' | off: 0 | size: 23
+
+Thu Mar  6 22:01:42 2025: DEBUG (src/lib/json.c:463): STARTING CALL
+	src: '[ "I have an unt' | off: 0 | size: 34
+Thu Mar  6 22:01:42 2025: DEBUG (src/lib/json.c:390): in parseArr
+	src: ' "I have an unte' | off: 0 | size: 33
+Thu Mar  6 22:01:42 2025: DEBUG (src/lib/json.c:191): in parseVal
+	src: '"I have an unter' | off: 1 | size: 32
+Thu Mar  6 22:01:42 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'I have an unterm' | off: 2 | size: 31
+Thu Mar  6 22:01:42 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ' | off: 31 | size: 31
+	res (count == 2):
+		{ type: 3, off: 2, len: 28, size: 1 }
+		{ type: 0, off: 0, len: 0, size: 0 }
+	pinfo: { status: 0, line: 1, col: 31, off: 31, tab: 1 }
+
+Thu Mar  6 22:01:42 2025: DEBUG (src/lib/json.c:463): STARTING CALL
+	src: '{ "I also": "hav' | off: 64 | size: 42
+Thu Mar  6 22:01:42 2025: DEBUG (src/lib/json.c:285): in parseObj
+	src: ' "I also": "have' | off: 0 | size: 41
+Thu Mar  6 22:01:42 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'I also": "have a' | off: 1 | size: 39
+Thu Mar  6 22:01:42 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ': "have an unter' | off: 8 | size: 39
+	res (count == 2):
+		{ type: 3, off: 1, len: 6, size: 1 }
+		{ type: 0, off: 0, len: 0, size: 0 }
+	pinfo: { status: 0, line: 1, col: 8, off: 8, tab: 1 }
+Thu Mar  6 22:01:42 2025: DEBUG (src/lib/json.c:191): in parseVal
+	src: '"have an untermi' | off: 9 | size: 30
+Thu Mar  6 22:01:42 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'have an untermin' | off: 10 | size: 29
+Thu Mar  6 22:01:42 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ' | off: 37 | size: 29
+	res (count == 3):
+		{ type: 3, off: 10, len: 26, size: 1 }
+		{ type: 0, off: 0, len: 0, size: 0 }
+		{ type: 0, off: 0, len: 0, size: 0 }
+	pinfo: { status: 0, line: 1, col: 37, off: 37, tab: 1 }
+
+Thu Mar  6 22:01:42 2025: DEBUG (src/lib/json.c:463): STARTING CALL
+	src: '[ "This is valid' | off: 78 | size: 25
+Thu Mar  6 22:01:42 2025: DEBUG (src/lib/json.c:390): in parseArr
+	src: ' "This is valid ' | off: 0 | size: 24
+Thu Mar  6 22:01:42 2025: DEBUG (src/lib/json.c:191): in parseVal
+	src: '"This is valid j' | off: 1 | size: 23
+Thu Mar  6 22:01:42 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'This is valid js' | off: 2 | size: 22
+Thu Mar  6 22:01:42 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ]' | off: 21 | size: 22
+	res (count == 2):
+		{ type: 3, off: 2, len: 18, size: 1 }
+		{ type: 3, off: 10, len: 26, size: 1 }
+	pinfo: { status: 0, line: 1, col: 21, off: 21, tab: 1 }
+Thu Mar  6 22:01:42 2025: DEBUG (src/lib/json.c:438): exiting parseArr
+	src: '' | off: 45 | size: 24
+	res (count == 2):
+		{ type: 2, off: 0, len: 1, size: 1 }
+		{ type: 3, off: 2, len: 18, size: 1 }
+	pinfo: { status: 0, line: 1, col: 45, off: 45, tab: 1 }
+On index 0
+On index 1
+On index 2
+Assertion (file build/tests_src_out/test_json_read.c, line 80) failed (3 operator_eq 0)
+
+Failure
+
+========================================
+	Test test_memory.c
+
+Success
+
+========================================
+	Conclusions
+
+1 out of
+ 4 tests failed
+
+========================================
+	Test test_http.c
+
+Success
+
+========================================
+	Test boilerplate_test.c
+
+Success
+
+========================================
+	Test test_json_read.c
+
+
+Thu Mar  6 22:09:04 2025: DEBUG (src/lib/json.c:463): STARTING CALL
+	src: 'This is not vali' | off: 0 | size: 23
+
+Thu Mar  6 22:09:04 2025: DEBUG (src/lib/json.c:463): STARTING CALL
+	src: '[ "I have an unt' | off: 0 | size: 34
+Thu Mar  6 22:09:04 2025: DEBUG (src/lib/json.c:390): in parseArr
+	src: ' "I have an unte' | off: 0 | size: 33
+Thu Mar  6 22:09:04 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"I have an unter' | off: 1 | size: 32
+Thu Mar  6 22:09:04 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'I have an unterm' | off: 2 | size: 31
+Thu Mar  6 22:09:04 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ' | off: 31 | size: 31
+	res (count == 2):
+		{ type: 3, off: 2, len: 28, size: 1 }
+		{ type: 0, off: 0, len: 0, size: 0 }
+	pinfo: { status: 0, line: 1, col: 31, off: 31, tab: 1 }
+
+Thu Mar  6 22:09:04 2025: DEBUG (src/lib/json.c:463): STARTING CALL
+	src: '{ "I also": "hav' | off: 64 | size: 42
+Thu Mar  6 22:09:04 2025: DEBUG (src/lib/json.c:285): in parseObj
+	src: ' "I also": "have' | off: 0 | size: 41
+Thu Mar  6 22:09:04 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'I also": "have a' | off: 1 | size: 39
+Thu Mar  6 22:09:04 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ': "have an unter' | off: 8 | size: 39
+	res (count == 2):
+		{ type: 3, off: 1, len: 6, size: 1 }
+		{ type: 0, off: 0, len: 0, size: 0 }
+	pinfo: { status: 0, line: 1, col: 8, off: 8, tab: 1 }
+Thu Mar  6 22:09:04 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"have an untermi' | off: 9 | size: 30
+Thu Mar  6 22:09:04 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'have an untermin' | off: 10 | size: 29
+Thu Mar  6 22:09:04 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ' | off: 37 | size: 29
+	res (count == 3):
+		{ type: 3, off: 10, len: 26, size: 1 }
+		{ type: 0, off: 0, len: 0, size: 0 }
+		{ type: 0, off: 0, len: 0, size: 0 }
+	pinfo: { status: 0, line: 1, col: 37, off: 37, tab: 1 }
+
+Thu Mar  6 22:09:04 2025: DEBUG (src/lib/json.c:463): STARTING CALL
+	src: '[ "This is valid' | off: 78 | size: 25
+Thu Mar  6 22:09:04 2025: DEBUG (src/lib/json.c:390): in parseArr
+	src: ' "This is valid ' | off: 0 | size: 24
+Thu Mar  6 22:09:04 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"This is valid j' | off: 1 | size: 23
+Thu Mar  6 22:09:04 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'This is valid js' | off: 2 | size: 22
+Thu Mar  6 22:09:04 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ]' | off: 21 | size: 22
+	res (count == 2):
+		{ type: 3, off: 2, len: 18, size: 1 }
+		{ type: 3, off: 10, len: 26, size: 1 }
+	pinfo: { status: 0, line: 1, col: 21, off: 21, tab: 1 }
+Thu Mar  6 22:09:04 2025: DEBUG (src/lib/json.c:438): exiting parseArr
+	src: '' | off: 45 | size: 24
+	res (count == 4):
+		{ type: 2, off: 0, len: 1, size: 1 }
+		{ type: 3, off: 2, len: 18, size: 1 }
+		{ type: 3, off: 10, len: 26, size: 1 }
+		{ type: 0, off: 0, len: 0, size: 0 }
+	pinfo: { status: 0, line: 1, col: 45, off: 45, tab: 1 }
+On index 0
+On index 1
+On index 2
+Assertion (file build/tests_src_out/test_json_read.c, line 80) failed (3 operator_eq 0)
+
+Failure
+
+========================================
+	Test test_memory.c
+
+Success
+
+========================================
+	Conclusions
+
+1 out of
+ 4 tests failed
+
+========================================
+	Test test_http.c
+
+Success
+
+========================================
+	Test boilerplate_test.c
+
+Success
+
+========================================
+	Test test_json_read.c
+
+Success
+
+========================================
+	Test test_memory.c
+
+Success
+
+========================================
+	Conclusions
+
+4 test(s) succeeded
+
+
+========================================
+	Test test_http.c
+
+Success
+
+========================================
+	Test boilerplate_test.c
+
+Success
+
+========================================
+	Test test_json_read.c
+
+
+Thu Mar  6 22:12:32 2025: DEBUG (src/lib/json.c:463): STARTING CALL
+	src: 'This is not vali' | off: 0 | size: 23
+
+Thu Mar  6 22:12:32 2025: DEBUG (src/lib/json.c:463): STARTING CALL
+	src: '[ "I have an unt' | off: 0 | size: 34
+Thu Mar  6 22:12:32 2025: DEBUG (src/lib/json.c:390): in parseArr
+	src: ' "I have an unte' | off: 0 | size: 33
+Thu Mar  6 22:12:32 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"I have an unter' | off: 1 | size: 32
+Thu Mar  6 22:12:32 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'I have an unterm' | off: 2 | size: 31
+Thu Mar  6 22:12:32 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ' | off: 31 | size: 31
+	res (count == 2):
+		{ type: 3, off: 2, len: 28, size: 1 }
+		{ type: 0, off: 0, len: 0, size: 0 }
+	pinfo: { status: 0, line: 1, col: 31, off: 31, tab: 1 }
+
+Thu Mar  6 22:12:32 2025: DEBUG (src/lib/json.c:463): STARTING CALL
+	src: '{ "I also": "hav' | off: 64 | size: 42
+Thu Mar  6 22:12:32 2025: DEBUG (src/lib/json.c:285): in parseObj
+	src: ' "I also": "have' | off: 0 | size: 41
+Thu Mar  6 22:12:32 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'I also": "have a' | off: 1 | size: 39
+Thu Mar  6 22:12:32 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ': "have an unter' | off: 8 | size: 39
+	res (count == 2):
+		{ type: 3, off: 1, len: 6, size: 1 }
+		{ type: 0, off: 0, len: 0, size: 0 }
+	pinfo: { status: 0, line: 1, col: 8, off: 8, tab: 1 }
+Thu Mar  6 22:12:32 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"have an untermi' | off: 9 | size: 30
+Thu Mar  6 22:12:32 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'have an untermin' | off: 10 | size: 29
+Thu Mar  6 22:12:32 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ' | off: 37 | size: 29
+	res (count == 3):
+		{ type: 3, off: 10, len: 26, size: 1 }
+		{ type: 0, off: 0, len: 0, size: 0 }
+		{ type: 0, off: 0, len: 0, size: 0 }
+	pinfo: { status: 0, line: 1, col: 37, off: 37, tab: 1 }
+
+Thu Mar  6 22:12:32 2025: DEBUG (src/lib/json.c:463): STARTING CALL
+	src: '[ "This is valid' | off: 78 | size: 25
+Thu Mar  6 22:12:32 2025: DEBUG (src/lib/json.c:390): in parseArr
+	src: ' "This is valid ' | off: 0 | size: 24
+Thu Mar  6 22:12:32 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"This is valid j' | off: 1 | size: 23
+Thu Mar  6 22:12:32 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'This is valid js' | off: 2 | size: 22
+Thu Mar  6 22:12:32 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ]' | off: 21 | size: 22
+	res (count == 2):
+		{ type: 3, off: 2, len: 18, size: 1 }
+		{ type: 0, off: 0, len: 0, size: 0 }
+	pinfo: { status: 0, line: 1, col: 21, off: 21, tab: 1 }
+Thu Mar  6 22:12:32 2025: DEBUG (src/lib/json.c:438): exiting parseArr
+	src: '' | off: 45 | size: 24
+	res (count == 2):
+		{ type: 2, off: 0, len: 1, size: 1 }
+		{ type: 3, off: 2, len: 18, size: 1 }
+	pinfo: { status: 0, line: 1, col: 45, off: 45, tab: 1 }
+On index 0
+On index 1
+On index 2
+
+Thu Mar  6 22:12:32 2025: DEBUG (src/lib/json.c:463): STARTING CALL
+	src: '{ "This is": "al' | off: 45 | size: 33
+Thu Mar  6 22:12:32 2025: DEBUG (src/lib/json.c:285): in parseObj
+	src: ' "This is": "als' | off: 0 | size: 32
+Thu Mar  6 22:12:32 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'This is": "also ' | off: 1 | size: 30
+Thu Mar  6 22:12:32 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ': "also valid js' | off: 9 | size: 30
+	res (count == 2):
+		{ type: 3, off: 1, len: 7, size: 1 }
+		{ type: 0, off: 0, len: 0, size: 0 }
+	pinfo: { status: 0, line: 1, col: 9, off: 9, tab: 1 }
+Thu Mar  6 22:12:32 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"also valid json' | off: 10 | size: 20
+Thu Mar  6 22:12:32 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'also valid json"' | off: 11 | size: 19
+Thu Mar  6 22:12:32 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' }' | off: 27 | size: 19
+	res (count == 3):
+		{ type: 3, off: 11, len: 15, size: 1 }
+		{ type: 0, off: 0, len: 0, size: 0 }
+		{ type: 0, off: 0, len: 0, size: 0 }
+	pinfo: { status: 0, line: 1, col: 27, off: 27, tab: 1 }
+Thu Mar  6 22:12:32 2025: DEBUG (src/lib/json.c:360): exiting parseObj
+	src: '' | off: 59 | size: 32
+	res (count == 5):
+		{ type: 1, off: 0, len: 0, size: 2 }
+		{ type: 3, off: 1, len: 7, size: 1 }
+		{ type: 3, off: 11, len: 15, size: 1 }
+		{ type: 0, off: 0, len: 0, size: 0 }
+		{ type: 0, off: 0, len: 0, size: 0 }
+	pinfo: { status: 0, line: 1, col: 59, off: 59, tab: 1 }
+Assertion (file build/tests_src_out/test_json_read.c, line 94) failed (5 operator_eq 3)
+
+Failure
+
+========================================
+	Test test_memory.c
+
+Success
+
+========================================
+	Conclusions
+
+1 out of
+ 4 tests failed
+
+========================================
+	Test test_http.c
+
+Success
+
+========================================
+	Test boilerplate_test.c
+
+Success
+
+========================================
+	Test test_json_read.c
+
+
+Thu Mar  6 22:22:41 2025: DEBUG (src/lib/json.c:463): STARTING CALL
+	src: 'This is not vali' | off: 0 | size: 23
+
+Thu Mar  6 22:22:41 2025: DEBUG (src/lib/json.c:463): STARTING CALL
+	src: '[ "I have an unt' | off: 0 | size: 34
+Thu Mar  6 22:22:41 2025: DEBUG (src/lib/json.c:391): in parseArr
+	src: ' "I have an unte' | off: 0 | size: 33
+Thu Mar  6 22:22:41 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"I have an unter' | off: 1 | size: 32
+Thu Mar  6 22:22:41 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'I have an unterm' | off: 2 | size: 31
+Thu Mar  6 22:22:41 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ' | off: 31 | size: 31
+	res (count == 2):
+		{ type: 3, off: 2, len: 28, size: 1 }
+		{ type: 0, off: 0, len: 0, size: 0 }
+	pinfo: { status: 0, line: 1, col: 31, off: 31, tab: 1 }
+
+Thu Mar  6 22:22:41 2025: DEBUG (src/lib/json.c:463): STARTING CALL
+	src: '{ "I also": "hav' | off: 64 | size: 42
+Thu Mar  6 22:22:41 2025: DEBUG (src/lib/json.c:285): in parseObj
+	src: ' "I also": "have' | off: 0 | size: 41
+Thu Mar  6 22:22:41 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'I also": "have a' | off: 1 | size: 39
+Thu Mar  6 22:22:41 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ': "have an unter' | off: 8 | size: 39
+	res (count == 2):
+		{ type: 3, off: 1, len: 6, size: 1 }
+		{ type: 0, off: 0, len: 0, size: 0 }
+	pinfo: { status: 0, line: 1, col: 8, off: 8, tab: 1 }
+Thu Mar  6 22:22:41 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"have an untermi' | off: 9 | size: 30
+Thu Mar  6 22:22:41 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'have an untermin' | off: 10 | size: 29
+Thu Mar  6 22:22:41 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ' | off: 37 | size: 29
+	res (count == 3):
+		{ type: 3, off: 10, len: 26, size: 1 }
+		{ type: 0, off: 0, len: 0, size: 0 }
+		{ type: 0, off: 0, len: 0, size: 0 }
+	pinfo: { status: 0, line: 1, col: 37, off: 37, tab: 1 }
+
+Thu Mar  6 22:22:41 2025: DEBUG (src/lib/json.c:463): STARTING CALL
+	src: '[ "This is valid' | off: 78 | size: 25
+Thu Mar  6 22:22:41 2025: DEBUG (src/lib/json.c:391): in parseArr
+	src: ' "This is valid ' | off: 0 | size: 24
+Thu Mar  6 22:22:41 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"This is valid j' | off: 1 | size: 23
+Thu Mar  6 22:22:41 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'This is valid js' | off: 2 | size: 22
+Thu Mar  6 22:22:41 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ]' | off: 21 | size: 22
+	res (count == 2):
+		{ type: 3, off: 2, len: 18, size: 1 }
+		{ type: 0, off: 0, len: 0, size: 0 }
+	pinfo: { status: 0, line: 1, col: 21, off: 21, tab: 1 }
+Thu Mar  6 22:22:41 2025: DEBUG (src/lib/json.c:438): exiting parseArr
+	src: '' | off: 45 | size: 24
+	res (count == 2):
+		{ type: 2, off: 0, len: 1, size: 2 }
+		{ type: 3, off: 2, len: 18, size: 1 }
+	pinfo: { status: 0, line: 1, col: 45, off: 45, tab: 1 }
+On index 0
+Assertion (file build/tests_src_out/test_json_read.c, line 85) failed (2 operator_eq 1)
+
+Failure
+
+========================================
+	Test test_memory.c
+
+Success
+
+========================================
+	Conclusions
+
+1 out of
+ 4 tests failed
+
+========================================
+	Test test_http.c
+
+Success
+
+========================================
+	Test boilerplate_test.c
+
+Success
+
+========================================
+	Test test_json_read.c
+
+
+Thu Mar  6 22:23:41 2025: DEBUG (src/lib/json.c:463): STARTING CALL
+	src: 'This is not vali' | off: 0 | size: 23
+
+Thu Mar  6 22:23:41 2025: DEBUG (src/lib/json.c:463): STARTING CALL
+	src: '[ "I have an unt' | off: 0 | size: 34
+Thu Mar  6 22:23:41 2025: DEBUG (src/lib/json.c:391): in parseArr
+	src: ' "I have an unte' | off: 0 | size: 33
+Thu Mar  6 22:23:41 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"I have an unter' | off: 1 | size: 32
+Thu Mar  6 22:23:41 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'I have an unterm' | off: 2 | size: 31
+Thu Mar  6 22:23:41 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ' | off: 31 | size: 31
+	res (count == 2):
+		{ type: 3, off: 2, len: 28, size: 1 }
+		{ type: 0, off: 0, len: 0, size: 0 }
+	pinfo: { status: 0, line: 1, col: 31, off: 31, tab: 1 }
+
+Thu Mar  6 22:23:41 2025: DEBUG (src/lib/json.c:463): STARTING CALL
+	src: '{ "I also": "hav' | off: 64 | size: 42
+Thu Mar  6 22:23:41 2025: DEBUG (src/lib/json.c:285): in parseObj
+	src: ' "I also": "have' | off: 0 | size: 41
+Thu Mar  6 22:23:41 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'I also": "have a' | off: 1 | size: 39
+Thu Mar  6 22:23:41 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ': "have an unter' | off: 8 | size: 39
+	res (count == 2):
+		{ type: 3, off: 1, len: 6, size: 1 }
+		{ type: 0, off: 0, len: 0, size: 0 }
+	pinfo: { status: 0, line: 1, col: 8, off: 8, tab: 1 }
+Thu Mar  6 22:23:41 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"have an untermi' | off: 9 | size: 30
+Thu Mar  6 22:23:41 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'have an untermin' | off: 10 | size: 29
+Thu Mar  6 22:23:41 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ' | off: 37 | size: 29
+	res (count == 3):
+		{ type: 3, off: 10, len: 26, size: 1 }
+		{ type: 0, off: 0, len: 0, size: 0 }
+		{ type: 0, off: 0, len: 0, size: 0 }
+	pinfo: { status: 0, line: 1, col: 37, off: 37, tab: 1 }
+
+Thu Mar  6 22:23:41 2025: DEBUG (src/lib/json.c:463): STARTING CALL
+	src: '[ "This is valid' | off: 78 | size: 25
+Thu Mar  6 22:23:41 2025: DEBUG (src/lib/json.c:391): in parseArr
+	src: ' "This is valid ' | off: 0 | size: 24
+Thu Mar  6 22:23:41 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"This is valid j' | off: 1 | size: 23
+Thu Mar  6 22:23:41 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'This is valid js' | off: 2 | size: 22
+Thu Mar  6 22:23:41 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ]' | off: 21 | size: 22
+	res (count == 2):
+		{ type: 3, off: 2, len: 18, size: 1 }
+		{ type: 0, off: 0, len: 0, size: 0 }
+	pinfo: { status: 0, line: 1, col: 21, off: 21, tab: 1 }
+Thu Mar  6 22:23:41 2025: DEBUG (src/lib/json.c:438): exiting parseArr
+	src: '' | off: 45 | size: 24
+	res (count == 2):
+		{ type: 2, off: 0, len: 1, size: 2 }
+		{ type: 3, off: 2, len: 18, size: 1 }
+	pinfo: { status: 0, line: 1, col: 45, off: 45, tab: 1 }
+On index 0
+On index 1
+On index 2
+
+Thu Mar  6 22:23:41 2025: DEBUG (src/lib/json.c:463): STARTING CALL
+	src: '{ "This is": "al' | off: 45 | size: 33
+Thu Mar  6 22:23:41 2025: DEBUG (src/lib/json.c:285): in parseObj
+	src: ' "This is": "als' | off: 0 | size: 32
+Thu Mar  6 22:23:41 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'This is": "also ' | off: 1 | size: 30
+Thu Mar  6 22:23:41 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ': "also valid js' | off: 9 | size: 30
+	res (count == 2):
+		{ type: 3, off: 1, len: 7, size: 1 }
+		{ type: 0, off: 0, len: 0, size: 0 }
+	pinfo: { status: 0, line: 1, col: 9, off: 9, tab: 1 }
+Thu Mar  6 22:23:41 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"also valid json' | off: 10 | size: 20
+Thu Mar  6 22:23:41 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'also valid json"' | off: 11 | size: 19
+Thu Mar  6 22:23:41 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' }' | off: 27 | size: 19
+	res (count == 3):
+		{ type: 3, off: 11, len: 15, size: 1 }
+		{ type: 0, off: 0, len: 0, size: 0 }
+		{ type: 0, off: 0, len: 0, size: 0 }
+	pinfo: { status: 0, line: 1, col: 27, off: 27, tab: 1 }
+Thu Mar  6 22:23:41 2025: DEBUG (src/lib/json.c:361): exiting parseObj
+	src: '' | off: 59 | size: 32
+	res (count == 5):
+		{ type: 1, off: 0, len: 0, size: 3 }
+		{ type: 8, off: 1, len: 7, size: 2 }
+		{ type: 3, off: 11, len: 15, size: 1 }
+		{ type: 0, off: 0, len: 0, size: 0 }
+		{ type: 0, off: 0, len: 0, size: 0 }
+	pinfo: { status: 0, line: 1, col: 59, off: 59, tab: 1 }
+Assertion (file build/tests_src_out/test_json_read.c, line 94) failed (5 operator_eq 3)
+
+Failure
+
+========================================
+	Test test_memory.c
+
+Success
+
+========================================
+	Conclusions
+
+1 out of
+ 4 tests failed
+
+========================================
+	Test test_http.c
+
+Success
+
+========================================
+	Test boilerplate_test.c
+
+Success
+
+========================================
+	Test test_json_read.c
+
+
+Thu Mar  6 22:24:18 2025: DEBUG (src/lib/json.c:463): STARTING CALL
+	src: 'This is not vali' | off: 0 | size: 23
+
+Thu Mar  6 22:24:18 2025: DEBUG (src/lib/json.c:463): STARTING CALL
+	src: '[ "I have an unt' | off: 0 | size: 34
+Thu Mar  6 22:24:18 2025: DEBUG (src/lib/json.c:391): in parseArr
+	src: ' "I have an unte' | off: 0 | size: 33
+Thu Mar  6 22:24:18 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"I have an unter' | off: 1 | size: 32
+Thu Mar  6 22:24:18 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'I have an unterm' | off: 2 | size: 31
+Thu Mar  6 22:24:18 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ' | off: 31 | size: 31
+	res (count == 2):
+		{ type: 3, off: 2, len: 28, size: 1 }
+		{ type: 0, off: 0, len: 0, size: 0 }
+	pinfo: { status: 0, line: 1, col: 31, off: 31, tab: 1 }
+
+Thu Mar  6 22:24:18 2025: DEBUG (src/lib/json.c:463): STARTING CALL
+	src: '{ "I also": "hav' | off: 64 | size: 42
+Thu Mar  6 22:24:18 2025: DEBUG (src/lib/json.c:285): in parseObj
+	src: ' "I also": "have' | off: 0 | size: 41
+Thu Mar  6 22:24:18 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'I also": "have a' | off: 1 | size: 39
+Thu Mar  6 22:24:18 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ': "have an unter' | off: 8 | size: 39
+	res (count == 2):
+		{ type: 3, off: 1, len: 6, size: 1 }
+		{ type: 0, off: 0, len: 0, size: 0 }
+	pinfo: { status: 0, line: 1, col: 8, off: 8, tab: 1 }
+Thu Mar  6 22:24:18 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"have an untermi' | off: 9 | size: 30
+Thu Mar  6 22:24:18 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'have an untermin' | off: 10 | size: 29
+Thu Mar  6 22:24:18 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ' | off: 37 | size: 29
+	res (count == 3):
+		{ type: 3, off: 10, len: 26, size: 1 }
+		{ type: 0, off: 0, len: 0, size: 0 }
+		{ type: 0, off: 0, len: 0, size: 0 }
+	pinfo: { status: 0, line: 1, col: 37, off: 37, tab: 1 }
+
+Thu Mar  6 22:24:18 2025: DEBUG (src/lib/json.c:463): STARTING CALL
+	src: '[ "This is valid' | off: 78 | size: 25
+Thu Mar  6 22:24:18 2025: DEBUG (src/lib/json.c:391): in parseArr
+	src: ' "This is valid ' | off: 0 | size: 24
+Thu Mar  6 22:24:18 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"This is valid j' | off: 1 | size: 23
+Thu Mar  6 22:24:18 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'This is valid js' | off: 2 | size: 22
+Thu Mar  6 22:24:18 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ]' | off: 21 | size: 22
+	res (count == 2):
+		{ type: 3, off: 2, len: 18, size: 1 }
+		{ type: 0, off: 0, len: 0, size: 0 }
+	pinfo: { status: 0, line: 1, col: 21, off: 21, tab: 1 }
+Thu Mar  6 22:24:18 2025: DEBUG (src/lib/json.c:438): exiting parseArr
+	src: '' | off: 45 | size: 24
+	res (count == 2):
+		{ type: 2, off: 0, len: 1, size: 2 }
+		{ type: 3, off: 2, len: 18, size: 1 }
+	pinfo: { status: 0, line: 1, col: 45, off: 45, tab: 1 }
+On index 0
+On index 1
+On index 2
+
+Thu Mar  6 22:24:18 2025: DEBUG (src/lib/json.c:463): STARTING CALL
+	src: '{ "This is": "al' | off: 45 | size: 33
+Thu Mar  6 22:24:18 2025: DEBUG (src/lib/json.c:285): in parseObj
+	src: ' "This is": "als' | off: 0 | size: 32
+Thu Mar  6 22:24:18 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'This is": "also ' | off: 1 | size: 30
+Thu Mar  6 22:24:18 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ': "also valid js' | off: 9 | size: 30
+	res (count == 2):
+		{ type: 3, off: 1, len: 7, size: 1 }
+		{ type: 0, off: 0, len: 0, size: 0 }
+	pinfo: { status: 0, line: 1, col: 9, off: 9, tab: 1 }
+Thu Mar  6 22:24:18 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"also valid json' | off: 10 | size: 20
+Thu Mar  6 22:24:18 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'also valid json"' | off: 11 | size: 19
+Thu Mar  6 22:24:18 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' }' | off: 27 | size: 19
+	res (count == 3):
+		{ type: 3, off: 11, len: 15, size: 1 }
+		{ type: 0, off: 0, len: 0, size: 0 }
+		{ type: 0, off: 0, len: 0, size: 0 }
+	pinfo: { status: 0, line: 1, col: 27, off: 27, tab: 1 }
+Thu Mar  6 22:24:18 2025: DEBUG (src/lib/json.c:361): exiting parseObj
+	src: '' | off: 59 | size: 32
+	res (count == 3):
+		{ type: 1, off: 0, len: 0, size: 3 }
+		{ type: 8, off: 1, len: 7, size: 2 }
+		{ type: 3, off: 11, len: 15, size: 1 }
+	pinfo: { status: 0, line: 1, col: 59, off: 59, tab: 1 }
+On index 0
+Assertion (file build/tests_src_out/test_json_read.c, line 103) failed (0 operator_eq 1)
+
+Failure
+
+========================================
+	Test test_memory.c
+
+Success
+
+========================================
+	Conclusions
+
+1 out of
+ 4 tests failed
+
+========================================
+	Test test_http.c
+
+Success
+
+========================================
+	Test boilerplate_test.c
+
+Success
+
+========================================
+	Test test_json_read.c
+
+
+Thu Mar  6 22:27:28 2025: DEBUG (src/lib/json.c:463): STARTING CALL
+	src: 'This is not vali' | off: 0 | size: 23
+
+Thu Mar  6 22:27:28 2025: DEBUG (src/lib/json.c:463): STARTING CALL
+	src: '[ "I have an unt' | off: 0 | size: 34
+Thu Mar  6 22:27:28 2025: DEBUG (src/lib/json.c:391): in parseArr
+	src: ' "I have an unte' | off: 0 | size: 33
+Thu Mar  6 22:27:28 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"I have an unter' | off: 1 | size: 32
+Thu Mar  6 22:27:28 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'I have an unterm' | off: 2 | size: 31
+Thu Mar  6 22:27:28 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ' | off: 31 | size: 31
+	res (count == 1):
+		{ type: 3, off: 2, len: 28, size: 1 }
+	pinfo: { status: 0, line: 1, col: 31, off: 31, tab: 1 }
+
+Thu Mar  6 22:27:28 2025: DEBUG (src/lib/json.c:463): STARTING CALL
+	src: '{ "I also": "hav' | off: 64 | size: 42
+Thu Mar  6 22:27:28 2025: DEBUG (src/lib/json.c:285): in parseObj
+	src: ' "I also": "have' | off: 0 | size: 41
+Thu Mar  6 22:27:28 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'I also": "have a' | off: 1 | size: 39
+Thu Mar  6 22:27:28 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ': "have an unter' | off: 8 | size: 39
+	res (count == 1):
+		{ type: 3, off: 1, len: 6, size: 1 }
+	pinfo: { status: 0, line: 1, col: 8, off: 8, tab: 1 }
+Thu Mar  6 22:27:28 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"have an untermi' | off: 9 | size: 30
+Thu Mar  6 22:27:28 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'have an untermin' | off: 10 | size: 29
+Thu Mar  6 22:27:28 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ' | off: 37 | size: 29
+	res (count == 1):
+		{ type: 3, off: 10, len: 26, size: 1 }
+	pinfo: { status: 0, line: 1, col: 37, off: 37, tab: 1 }
+
+Thu Mar  6 22:27:28 2025: DEBUG (src/lib/json.c:463): STARTING CALL
+	src: '[ "This is valid' | off: 78 | size: 25
+Thu Mar  6 22:27:28 2025: DEBUG (src/lib/json.c:391): in parseArr
+	src: ' "This is valid ' | off: 0 | size: 24
+Thu Mar  6 22:27:28 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"This is valid j' | off: 1 | size: 23
+Thu Mar  6 22:27:28 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'This is valid js' | off: 2 | size: 22
+Thu Mar  6 22:27:28 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ]' | off: 21 | size: 22
+	res (count == 1):
+		{ type: 3, off: 2, len: 18, size: 1 }
+	pinfo: { status: 0, line: 1, col: 21, off: 21, tab: 1 }
+Thu Mar  6 22:27:28 2025: DEBUG (src/lib/json.c:438): exiting parseArr
+	src: '' | off: 45 | size: 24
+	res (count == 2):
+		{ type: 2, off: 0, len: 1, size: 2 }
+		{ type: 3, off: 2, len: 18, size: 1 }
+	pinfo: { status: 0, line: 1, col: 45, off: 45, tab: 1 }
+On index 0
+On index 1
+On index 2
+
+Thu Mar  6 22:27:28 2025: DEBUG (src/lib/json.c:463): STARTING CALL
+	src: '{ "This is": "al' | off: 45 | size: 33
+Thu Mar  6 22:27:28 2025: DEBUG (src/lib/json.c:285): in parseObj
+	src: ' "This is": "als' | off: 0 | size: 32
+Thu Mar  6 22:27:28 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'This is": "also ' | off: 1 | size: 30
+Thu Mar  6 22:27:28 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ': "also valid js' | off: 9 | size: 30
+	res (count == 1):
+		{ type: 3, off: 1, len: 7, size: 1 }
+	pinfo: { status: 0, line: 1, col: 9, off: 9, tab: 1 }
+Thu Mar  6 22:27:28 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"also valid json' | off: 10 | size: 20
+Thu Mar  6 22:27:28 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'also valid json"' | off: 11 | size: 19
+Thu Mar  6 22:27:28 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' }' | off: 27 | size: 19
+	res (count == 1):
+		{ type: 3, off: 11, len: 15, size: 1 }
+	pinfo: { status: 0, line: 1, col: 27, off: 27, tab: 1 }
+Thu Mar  6 22:27:28 2025: DEBUG (src/lib/json.c:361): exiting parseObj
+	src: '' | off: 59 | size: 32
+	res (count == 3):
+		{ type: 1, off: 0, len: 0, size: 3 }
+		{ type: 8, off: 1, len: 7, size: 2 }
+		{ type: 3, off: 11, len: 15, size: 1 }
+	pinfo: { status: 0, line: 1, col: 59, off: 59, tab: 1 }
+On index 0
+Assertion (file build/tests_src_out/test_json_read.c, line 103) failed (0 operator_eq 1)
+
+Failure
+
+========================================
+	Test test_memory.c
+
+Success
+
+========================================
+	Conclusions
+
+1 out of
+ 4 tests failed
+
+========================================
+	Test test_http.c
+
+Success
+
+========================================
+	Test boilerplate_test.c
+
+Success
+
+========================================
+	Test test_json_read.c
+
+
+Thu Mar  6 22:33:45 2025: DEBUG (src/lib/json.c:463): STARTING CALL
+	src: 'This is not vali' | off: 0 | size: 23
+
+Thu Mar  6 22:33:45 2025: DEBUG (src/lib/json.c:463): STARTING CALL
+	src: '[ "I have an unt' | off: 0 | size: 34
+Thu Mar  6 22:33:45 2025: DEBUG (src/lib/json.c:391): in parseArr
+	src: ' "I have an unte' | off: 0 | size: 33
+Thu Mar  6 22:33:45 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"I have an unter' | off: 1 | size: 32
+Thu Mar  6 22:33:45 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'I have an unterm' | off: 2 | size: 31
+Thu Mar  6 22:33:45 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ' | off: 31 | size: 31
+	res (count == 1):
+		{ type: 3, off: 2, len: 28, size: 1 }
+	pinfo: { status: 0, line: 1, col: 31, off: 31, tab: 1 }
+
+Thu Mar  6 22:33:45 2025: DEBUG (src/lib/json.c:463): STARTING CALL
+	src: '{ "I also": "hav' | off: 64 | size: 42
+Thu Mar  6 22:33:45 2025: DEBUG (src/lib/json.c:285): in parseObj
+	src: ' "I also": "have' | off: 0 | size: 41
+Thu Mar  6 22:33:45 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'I also": "have a' | off: 1 | size: 39
+Thu Mar  6 22:33:45 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ': "have an unter' | off: 8 | size: 39
+	res (count == 1):
+		{ type: 3, off: 1, len: 6, size: 1 }
+	pinfo: { status: 0, line: 1, col: 8, off: 8, tab: 1 }
+Thu Mar  6 22:33:45 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"have an untermi' | off: 9 | size: 30
+Thu Mar  6 22:33:45 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'have an untermin' | off: 10 | size: 29
+Thu Mar  6 22:33:45 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ' | off: 37 | size: 29
+	res (count == 1):
+		{ type: 3, off: 10, len: 26, size: 1 }
+	pinfo: { status: 0, line: 1, col: 37, off: 37, tab: 1 }
+
+Thu Mar  6 22:33:45 2025: DEBUG (src/lib/json.c:463): STARTING CALL
+	src: '[ "This is valid' | off: 78 | size: 25
+Thu Mar  6 22:33:45 2025: DEBUG (src/lib/json.c:391): in parseArr
+	src: ' "This is valid ' | off: 0 | size: 24
+Thu Mar  6 22:33:45 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"This is valid j' | off: 1 | size: 23
+Thu Mar  6 22:33:45 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'This is valid js' | off: 2 | size: 22
+Thu Mar  6 22:33:45 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ]' | off: 21 | size: 22
+	res (count == 1):
+		{ type: 3, off: 2, len: 18, size: 1 }
+	pinfo: { status: 0, line: 1, col: 21, off: 21, tab: 1 }
+Thu Mar  6 22:33:45 2025: DEBUG (src/lib/json.c:438): exiting parseArr
+	src: '' | off: 45 | size: 24
+	res (count == 2):
+		{ type: 2, off: 0, len: 1, size: 2 }
+		{ type: 3, off: 2, len: 18, size: 1 }
+	pinfo: { status: 0, line: 1, col: 45, off: 45, tab: 1 }
+On index 0
+On index 1
+On index 2
+
+Thu Mar  6 22:33:45 2025: DEBUG (src/lib/json.c:463): STARTING CALL
+	src: '{ "This is": "al' | off: 45 | size: 33
+Thu Mar  6 22:33:45 2025: DEBUG (src/lib/json.c:285): in parseObj
+	src: ' "This is": "als' | off: 0 | size: 32
+Thu Mar  6 22:33:45 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'This is": "also ' | off: 1 | size: 30
+Thu Mar  6 22:33:45 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ': "also valid js' | off: 9 | size: 30
+	res (count == 1):
+		{ type: 3, off: 1, len: 7, size: 1 }
+	pinfo: { status: 0, line: 1, col: 9, off: 9, tab: 1 }
+Thu Mar  6 22:33:45 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"also valid json' | off: 10 | size: 20
+Thu Mar  6 22:33:45 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'also valid json"' | off: 11 | size: 19
+Thu Mar  6 22:33:45 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' }' | off: 27 | size: 19
+	res (count == 1):
+		{ type: 3, off: 11, len: 15, size: 1 }
+	pinfo: { status: 0, line: 1, col: 27, off: 27, tab: 1 }
+Thu Mar  6 22:33:45 2025: DEBUG (src/lib/json.c:361): exiting parseObj
+	src: '' | off: 59 | size: 32
+	res (count == 3):
+		{ type: 1, off: 0, len: 0, size: 3 }
+		{ type: 8, off: 1, len: 7, size: 2 }
+		{ type: 3, off: 11, len: 15, size: 1 }
+	pinfo: { status: 0, line: 1, col: 59, off: 59, tab: 1 }
+On index 0
+Assertion (file build/tests_src_out/test_json_read.c, line 103) failed (0 operator_eq 1)
+
+Failure
+
+========================================
+	Test test_memory.c
+
+Success
+
+========================================
+	Conclusions
+
+1 out of
+ 4 tests failed
+
+========================================
+	Test test_http.c
+
+Success
+
+========================================
+	Test boilerplate_test.c
+
+Success
+
+========================================
+	Test test_json_read.c
+
+
+Thu Mar  6 22:37:01 2025: DEBUG (src/lib/json.c:463): STARTING CALL
+	src: 'This is not vali' | off: 0 | size: 23
+
+Thu Mar  6 22:37:01 2025: DEBUG (src/lib/json.c:463): STARTING CALL
+	src: '[ "I have an unt' | off: 0 | size: 34
+Thu Mar  6 22:37:01 2025: DEBUG (src/lib/json.c:391): in parseArr
+	src: ' "I have an unte' | off: 0 | size: 33
+Thu Mar  6 22:37:01 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"I have an unter' | off: 1 | size: 32
+Thu Mar  6 22:37:01 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'I have an unterm' | off: 2 | size: 31
+Thu Mar  6 22:37:01 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ' | off: 31 | size: 31
+	res (count == 1):
+		{ type: 3, off: 2, len: 28, size: 1 }
+	pinfo: { status: 0, line: 1, col: 31, off: 31, tab: 1 }
+
+Thu Mar  6 22:37:01 2025: DEBUG (src/lib/json.c:463): STARTING CALL
+	src: '{ "I also": "hav' | off: 64 | size: 42
+Thu Mar  6 22:37:01 2025: DEBUG (src/lib/json.c:285): in parseObj
+	src: ' "I also": "have' | off: 0 | size: 41
+Thu Mar  6 22:37:01 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'I also": "have a' | off: 1 | size: 39
+Thu Mar  6 22:37:01 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ': "have an unter' | off: 8 | size: 39
+	res (count == 1):
+		{ type: 3, off: 1, len: 6, size: 1 }
+	pinfo: { status: 0, line: 1, col: 8, off: 8, tab: 1 }
+Thu Mar  6 22:37:01 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"have an untermi' | off: 9 | size: 30
+Thu Mar  6 22:37:01 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'have an untermin' | off: 10 | size: 29
+Thu Mar  6 22:37:01 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ' | off: 37 | size: 29
+	res (count == 1):
+		{ type: 3, off: 10, len: 26, size: 1 }
+	pinfo: { status: 0, line: 1, col: 37, off: 37, tab: 1 }
+
+Thu Mar  6 22:37:01 2025: DEBUG (src/lib/json.c:463): STARTING CALL
+	src: '[ "This is valid' | off: 78 | size: 25
+Thu Mar  6 22:37:01 2025: DEBUG (src/lib/json.c:391): in parseArr
+	src: ' "This is valid ' | off: 0 | size: 24
+Thu Mar  6 22:37:01 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"This is valid j' | off: 1 | size: 23
+Thu Mar  6 22:37:01 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'This is valid js' | off: 2 | size: 22
+Thu Mar  6 22:37:01 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ]' | off: 21 | size: 22
+	res (count == 1):
+		{ type: 3, off: 2, len: 18, size: 1 }
+	pinfo: { status: 0, line: 1, col: 21, off: 21, tab: 1 }
+Thu Mar  6 22:37:01 2025: DEBUG (src/lib/json.c:438): exiting parseArr
+	src: '' | off: 45 | size: 24
+	res (count == 2):
+		{ type: 2, off: 0, len: 1, size: 2 }
+		{ type: 3, off: 2, len: 18, size: 1 }
+	pinfo: { status: 0, line: 1, col: 45, off: 45, tab: 1 }
+On index 0
+On index 1
+On index 2
+
+Thu Mar  6 22:37:01 2025: DEBUG (src/lib/json.c:463): STARTING CALL
+	src: '{ "This is": "al' | off: 45 | size: 33
+Thu Mar  6 22:37:01 2025: DEBUG (src/lib/json.c:285): in parseObj
+	src: ' "This is": "als' | off: 0 | size: 32
+Thu Mar  6 22:37:01 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'This is": "also ' | off: 1 | size: 30
+Thu Mar  6 22:37:01 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ': "also valid js' | off: 9 | size: 30
+	res (count == 1):
+		{ type: 3, off: 1, len: 7, size: 1 }
+	pinfo: { status: 0, line: 1, col: 9, off: 9, tab: 1 }
+Thu Mar  6 22:37:01 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"also valid json' | off: 10 | size: 20
+Thu Mar  6 22:37:01 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'also valid json"' | off: 11 | size: 19
+Thu Mar  6 22:37:01 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' }' | off: 27 | size: 19
+	res (count == 1):
+		{ type: 3, off: 11, len: 15, size: 1 }
+	pinfo: { status: 0, line: 1, col: 27, off: 27, tab: 1 }
+Thu Mar  6 22:37:01 2025: DEBUG (src/lib/json.c:361): exiting parseObj
+	src: '' | off: 59 | size: 32
+	res (count == 3):
+		{ type: 1, off: 0, len: 0, size: 3 }
+		{ type: 8, off: 1, len: 7, size: 2 }
+		{ type: 3, off: 11, len: 15, size: 1 }
+	pinfo: { status: 0, line: 1, col: 59, off: 59, tab: 1 }
+On index 0
+Assertion (file build/tests_src_out/test_json_read.c, line 103) failed (0 operator_eq 1)
+
+Failure
+
+========================================
+	Test test_memory.c
+
+Success
+
+========================================
+	Conclusions
+
+1 out of
+ 4 tests failed
+
+========================================
+	Test test_http.c
+
+Success
+
+========================================
+	Test boilerplate_test.c
+
+Success
+
+========================================
+	Test test_json_read.c
+
+
+Thu Mar  6 22:39:47 2025: DEBUG (src/lib/json.c:463): STARTING CALL
+	src: 'This is not vali' | off: 0 | size: 23
+
+Thu Mar  6 22:39:47 2025: DEBUG (src/lib/json.c:463): STARTING CALL
+	src: '[ "I have an unt' | off: 0 | size: 34
+Thu Mar  6 22:39:47 2025: DEBUG (src/lib/json.c:391): in parseArr
+	src: ' "I have an unte' | off: 0 | size: 33
+Thu Mar  6 22:39:47 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"I have an unter' | off: 1 | size: 32
+Thu Mar  6 22:39:47 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'I have an unterm' | off: 2 | size: 31
+Thu Mar  6 22:39:47 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ' | off: 31 | size: 31
+	res (count == 1):
+		{ type: 3, off: 2, len: 28, size: 1 }
+	pinfo: { status: 0, line: 1, col: 31, off: 31, tab: 1 }
+
+Thu Mar  6 22:39:47 2025: DEBUG (src/lib/json.c:463): STARTING CALL
+	src: '{ "I also": "hav' | off: 64 | size: 42
+Thu Mar  6 22:39:47 2025: DEBUG (src/lib/json.c:285): in parseObj
+	src: ' "I also": "have' | off: 0 | size: 41
+Thu Mar  6 22:39:47 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'I also": "have a' | off: 1 | size: 39
+Thu Mar  6 22:39:47 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ': "have an unter' | off: 8 | size: 39
+	res (count == 1):
+		{ type: 3, off: 1, len: 6, size: 1 }
+	pinfo: { status: 0, line: 1, col: 8, off: 8, tab: 1 }
+Thu Mar  6 22:39:47 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"have an untermi' | off: 9 | size: 30
+Thu Mar  6 22:39:47 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'have an untermin' | off: 10 | size: 29
+Thu Mar  6 22:39:47 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ' | off: 37 | size: 29
+	res (count == 1):
+		{ type: 3, off: 10, len: 26, size: 1 }
+	pinfo: { status: 0, line: 1, col: 37, off: 37, tab: 1 }
+
+Thu Mar  6 22:39:47 2025: DEBUG (src/lib/json.c:463): STARTING CALL
+	src: '[ "This is valid' | off: 78 | size: 25
+Thu Mar  6 22:39:47 2025: DEBUG (src/lib/json.c:391): in parseArr
+	src: ' "This is valid ' | off: 0 | size: 24
+Thu Mar  6 22:39:47 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"This is valid j' | off: 1 | size: 23
+Thu Mar  6 22:39:47 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'This is valid js' | off: 2 | size: 22
+Thu Mar  6 22:39:47 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ]' | off: 21 | size: 22
+	res (count == 1):
+		{ type: 3, off: 2, len: 18, size: 1 }
+	pinfo: { status: 0, line: 1, col: 21, off: 21, tab: 1 }
+Thu Mar  6 22:39:47 2025: DEBUG (src/lib/json.c:438): exiting parseArr
+	src: '' | off: 45 | size: 24
+	res (count == 2):
+		{ type: 2, off: 0, len: 1, size: 2 }
+		{ type: 3, off: 2, len: 18, size: 1 }
+	pinfo: { status: 0, line: 1, col: 45, off: 45, tab: 1 }
+On index 0
+On index 1
+On index 2
+
+Thu Mar  6 22:39:47 2025: DEBUG (src/lib/json.c:463): STARTING CALL
+	src: '{ "This is": "al' | off: 45 | size: 33
+Thu Mar  6 22:39:47 2025: DEBUG (src/lib/json.c:285): in parseObj
+	src: ' "This is": "als' | off: 0 | size: 32
+Thu Mar  6 22:39:47 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'This is": "also ' | off: 1 | size: 30
+Thu Mar  6 22:39:47 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ': "also valid js' | off: 9 | size: 30
+	res (count == 1):
+		{ type: 3, off: 1, len: 7, size: 1 }
+	pinfo: { status: 0, line: 1, col: 9, off: 9, tab: 1 }
+Thu Mar  6 22:39:47 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"also valid json' | off: 10 | size: 20
+Thu Mar  6 22:39:47 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'also valid json"' | off: 11 | size: 19
+Thu Mar  6 22:39:47 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' }' | off: 27 | size: 19
+	res (count == 1):
+		{ type: 3, off: 11, len: 15, size: 1 }
+	pinfo: { status: 0, line: 1, col: 27, off: 27, tab: 1 }
+Thu Mar  6 22:39:47 2025: DEBUG (src/lib/json.c:361): exiting parseObj
+	src: '' | off: 59 | size: 32
+	res (count == 3):
+		{ type: 1, off: 0, len: 0, size: 3 }
+		{ type: 8, off: 1, len: 7, size: 2 }
+		{ type: 3, off: 11, len: 15, size: 1 }
+	pinfo: { status: 0, line: 1, col: 59, off: 59, tab: 1 }
+On index 0
+Assertion (file build/tests_src_out/test_json_read.c, line 103) failed (0 operator_eq 1)
+
+Failure
+
+========================================
+	Test test_memory.c
+
+Success
+
+========================================
+	Conclusions
+
+1 out of
+ 4 tests failed
+
+========================================
+	Test test_http.c
+
+Success
+
+========================================
+	Test boilerplate_test.c
+
+Success
+
+========================================
+	Test test_json_read.c
+
+
+Thu Mar  6 22:40:04 2025: DEBUG (src/lib/json.c:464): STARTING CALL
+	src: 'This is not vali' | off: 0 | size: 23
+
+Thu Mar  6 22:40:04 2025: DEBUG (src/lib/json.c:464): STARTING CALL
+	src: '[ "I have an unt' | off: 0 | size: 34
+Thu Mar  6 22:40:04 2025: DEBUG (src/lib/json.c:392): in parseArr
+	src: ' "I have an unte' | off: 0 | size: 33
+Thu Mar  6 22:40:04 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"I have an unter' | off: 1 | size: 32
+Thu Mar  6 22:40:04 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'I have an unterm' | off: 2 | size: 31
+Thu Mar  6 22:40:04 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ' | off: 31 | size: 31
+	res (count == 1):
+		{ type: 3, off: 2, len: 28, size: 1 }
+	pinfo: { status: 0, line: 1, col: 31, off: 31, tab: 1 }
+
+Thu Mar  6 22:40:04 2025: DEBUG (src/lib/json.c:464): STARTING CALL
+	src: '{ "I also": "hav' | off: 64 | size: 42
+Thu Mar  6 22:40:04 2025: DEBUG (src/lib/json.c:285): in parseObj
+	src: ' "I also": "have' | off: 0 | size: 41
+Thu Mar  6 22:40:04 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'I also": "have a' | off: 1 | size: 39
+Thu Mar  6 22:40:04 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ': "have an unter' | off: 8 | size: 39
+	res (count == 1):
+		{ type: 3, off: 1, len: 6, size: 1 }
+	pinfo: { status: 0, line: 1, col: 8, off: 8, tab: 1 }
+Thu Mar  6 22:40:04 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"have an untermi' | off: 9 | size: 30
+Thu Mar  6 22:40:04 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'have an untermin' | off: 10 | size: 29
+Thu Mar  6 22:40:04 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ' | off: 37 | size: 29
+	res (count == 1):
+		{ type: 3, off: 10, len: 26, size: 1 }
+	pinfo: { status: 0, line: 1, col: 37, off: 37, tab: 1 }
+
+Thu Mar  6 22:40:04 2025: DEBUG (src/lib/json.c:464): STARTING CALL
+	src: '[ "This is valid' | off: 78 | size: 25
+Thu Mar  6 22:40:04 2025: DEBUG (src/lib/json.c:392): in parseArr
+	src: ' "This is valid ' | off: 0 | size: 24
+Thu Mar  6 22:40:04 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"This is valid j' | off: 1 | size: 23
+Thu Mar  6 22:40:04 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'This is valid js' | off: 2 | size: 22
+Thu Mar  6 22:40:04 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ]' | off: 21 | size: 22
+	res (count == 1):
+		{ type: 3, off: 2, len: 18, size: 1 }
+	pinfo: { status: 0, line: 1, col: 21, off: 21, tab: 1 }
+Thu Mar  6 22:40:04 2025: DEBUG (src/lib/json.c:439): exiting parseArr
+	src: '' | off: 45 | size: 24
+	res (count == 2):
+		{ type: 2, off: 0, len: 1, size: 2 }
+		{ type: 3, off: 2, len: 18, size: 1 }
+	pinfo: { status: 0, line: 1, col: 45, off: 45, tab: 1 }
+On index 0
+On index 1
+On index 2
+
+Thu Mar  6 22:40:04 2025: DEBUG (src/lib/json.c:464): STARTING CALL
+	src: '{ "This is": "al' | off: 45 | size: 33
+Thu Mar  6 22:40:04 2025: DEBUG (src/lib/json.c:285): in parseObj
+	src: ' "This is": "als' | off: 0 | size: 32
+Thu Mar  6 22:40:04 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'This is": "also ' | off: 1 | size: 30
+Thu Mar  6 22:40:04 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ': "also valid js' | off: 9 | size: 30
+	res (count == 1):
+		{ type: 3, off: 1, len: 7, size: 1 }
+	pinfo: { status: 0, line: 1, col: 9, off: 9, tab: 1 }
+Thu Mar  6 22:40:04 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"also valid json' | off: 10 | size: 20
+Thu Mar  6 22:40:04 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'also valid json"' | off: 11 | size: 19
+Thu Mar  6 22:40:04 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' }' | off: 27 | size: 19
+	res (count == 1):
+		{ type: 3, off: 11, len: 15, size: 1 }
+	pinfo: { status: 0, line: 1, col: 27, off: 27, tab: 1 }
+Thu Mar  6 22:40:04 2025: DEBUG (src/lib/json.c:362): exiting parseObj
+	src: '' | off: 59 | size: 32
+	res (count == 3):
+		{ type: 1, off: 0, len: 1, size: 3 }
+		{ type: 8, off: 1, len: 7, size: 2 }
+		{ type: 3, off: 11, len: 15, size: 1 }
+	pinfo: { status: 0, line: 1, col: 59, off: 59, tab: 1 }
+On index 0
+On index 1
+Assertion (file build/tests_src_out/test_json_read.c, line 102) failed (1 operator_eq 2)
+
+Failure
+
+========================================
+	Test test_memory.c
+
+Success
+
+========================================
+	Conclusions
+
+1 out of
+ 4 tests failed
+
+========================================
+	Test test_http.c
+
+Success
+
+========================================
+	Test boilerplate_test.c
+
+Success
+
+========================================
+	Test test_json_read.c
+
+
+Thu Mar  6 22:57:19 2025: DEBUG (src/lib/json.c:465): STARTING CALL
+	src: 'This is not vali' | off: 0 | size: 23
+
+Thu Mar  6 22:57:19 2025: DEBUG (src/lib/json.c:465): STARTING CALL
+	src: '[ "I have an unt' | off: 0 | size: 34
+Thu Mar  6 22:57:19 2025: DEBUG (src/lib/json.c:393): in parseArr
+	src: ' "I have an unte' | off: 0 | size: 33
+Thu Mar  6 22:57:19 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"I have an unter' | off: 1 | size: 32
+Thu Mar  6 22:57:19 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'I have an unterm' | off: 2 | size: 31
+Thu Mar  6 22:57:19 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ' | off: 31 | size: 31
+	res (count == 1):
+		{ type: 3, off: 2, len: 28, size: 1 }
+	pinfo: { status: 0, line: 1, col: 31, off: 31, tab: 1 }
+
+Thu Mar  6 22:57:19 2025: DEBUG (src/lib/json.c:465): STARTING CALL
+	src: '{ "I also": "hav' | off: 64 | size: 42
+Thu Mar  6 22:57:19 2025: DEBUG (src/lib/json.c:285): in parseObj
+	src: ' "I also": "have' | off: 0 | size: 41
+Thu Mar  6 22:57:19 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'I also": "have a' | off: 2 | size: 39
+Thu Mar  6 22:57:19 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ': "have an unter' | off: 9 | size: 39
+	res (count == 1):
+		{ type: 3, off: 2, len: 6, size: 1 }
+	pinfo: { status: 0, line: 1, col: 8, off: 9, tab: 1 }
+Thu Mar  6 22:57:19 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"have an untermi' | off: 10 | size: 30
+Thu Mar  6 22:57:19 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'have an untermin' | off: 11 | size: 29
+Thu Mar  6 22:57:19 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ' | off: 38 | size: 29
+	res (count == 1):
+		{ type: 3, off: 11, len: 26, size: 1 }
+	pinfo: { status: 0, line: 1, col: 37, off: 38, tab: 1 }
+
+Thu Mar  6 22:57:19 2025: DEBUG (src/lib/json.c:465): STARTING CALL
+	src: '[ "This is valid' | off: 79 | size: 25
+Thu Mar  6 22:57:19 2025: DEBUG (src/lib/json.c:393): in parseArr
+	src: ' "This is valid ' | off: 0 | size: 24
+Thu Mar  6 22:57:19 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"This is valid j' | off: 1 | size: 23
+Thu Mar  6 22:57:19 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'This is valid js' | off: 2 | size: 22
+Thu Mar  6 22:57:19 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ]' | off: 21 | size: 22
+	res (count == 1):
+		{ type: 3, off: 2, len: 18, size: 1 }
+	pinfo: { status: 0, line: 1, col: 21, off: 21, tab: 1 }
+Thu Mar  6 22:57:19 2025: DEBUG (src/lib/json.c:440): exiting parseArr
+	src: '' | off: 45 | size: 24
+	res (count == 2):
+		{ type: 2, off: 0, len: 1, size: 2 }
+		{ type: 3, off: 2, len: 18, size: 1 }
+	pinfo: { status: 0, line: 1, col: 45, off: 45, tab: 1 }
+On index 0
+On index 1
+On index 2
+
+Thu Mar  6 22:57:19 2025: DEBUG (src/lib/json.c:465): STARTING CALL
+	src: '{ "This is": "al' | off: 45 | size: 33
+Thu Mar  6 22:57:19 2025: DEBUG (src/lib/json.c:285): in parseObj
+	src: ' "This is": "als' | off: 0 | size: 32
+Thu Mar  6 22:57:19 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'This is": "also ' | off: 2 | size: 30
+Thu Mar  6 22:57:19 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ': "also valid js' | off: 10 | size: 30
+	res (count == 1):
+		{ type: 3, off: 2, len: 7, size: 1 }
+	pinfo: { status: 0, line: 1, col: 9, off: 10, tab: 1 }
+Thu Mar  6 22:57:19 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"also valid json' | off: 11 | size: 20
+Thu Mar  6 22:57:19 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'also valid json"' | off: 12 | size: 19
+Thu Mar  6 22:57:19 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' }' | off: 28 | size: 19
+	res (count == 1):
+		{ type: 3, off: 12, len: 15, size: 1 }
+	pinfo: { status: 0, line: 1, col: 27, off: 28, tab: 1 }
+Thu Mar  6 22:57:19 2025: DEBUG (src/lib/json.c:363): exiting parseObj
+	src: '' | off: 60 | size: 32
+	res (count == 3):
+		{ type: 1, off: 0, len: 1, size: 3 }
+		{ type: 8, off: 2, len: 7, size: 2 }
+		{ type: 3, off: 12, len: 15, size: 1 }
+	pinfo: { status: 0, line: 1, col: 59, off: 60, tab: 1 }
+On index 0
+On index 1
+On index 2
+Assertion (file build/tests_src_out/test_json_read.c, line 102) failed (12 operator_eq 14)
+
+Failure
+
+========================================
+	Test test_memory.c
+
+Success
+
+========================================
+	Conclusions
+
+1 out of
+ 4 tests failed
+
+========================================
+	Test test_http.c
+
+Success
+
+========================================
+	Test boilerplate_test.c
+
+Success
+
+========================================
+	Test test_json_read.c
+
+
+Thu Mar  6 22:59:23 2025: DEBUG (src/lib/json.c:466): STARTING CALL
+	src: 'This is not vali' | off: 0 | size: 23
+
+Thu Mar  6 22:59:23 2025: DEBUG (src/lib/json.c:466): STARTING CALL
+	src: '[ "I have an unt' | off: 0 | size: 34
+Thu Mar  6 22:59:23 2025: DEBUG (src/lib/json.c:394): in parseArr
+	src: ' "I have an unte' | off: 0 | size: 33
+Thu Mar  6 22:59:23 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"I have an unter' | off: 1 | size: 32
+Thu Mar  6 22:59:23 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'I have an unterm' | off: 2 | size: 31
+Thu Mar  6 22:59:23 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ' | off: 31 | size: 31
+	res (count == 1):
+		{ type: 3, off: 2, len: 28, size: 1 }
+	pinfo: { status: 0, line: 1, col: 31, off: 31, tab: 1 }
+
+Thu Mar  6 22:59:23 2025: DEBUG (src/lib/json.c:466): STARTING CALL
+	src: '{ "I also": "hav' | off: 64 | size: 42
+Thu Mar  6 22:59:23 2025: DEBUG (src/lib/json.c:285): in parseObj
+	src: ' "I also": "have' | off: 0 | size: 41
+Thu Mar  6 22:59:23 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'I also": "have a' | off: 2 | size: 39
+Thu Mar  6 22:59:23 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ': "have an unter' | off: 9 | size: 39
+	res (count == 1):
+		{ type: 3, off: 2, len: 6, size: 1 }
+	pinfo: { status: 0, line: 1, col: 8, off: 9, tab: 1 }
+Thu Mar  6 22:59:23 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"have an untermi' | off: 11 | size: 30
+Thu Mar  6 22:59:23 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'have an untermin' | off: 12 | size: 29
+Thu Mar  6 22:59:23 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ' | off: 39 | size: 29
+	res (count == 1):
+		{ type: 3, off: 12, len: 26, size: 1 }
+	pinfo: { status: 0, line: 1, col: 37, off: 39, tab: 1 }
+
+Thu Mar  6 22:59:23 2025: DEBUG (src/lib/json.c:466): STARTING CALL
+	src: '[ "This is valid' | off: 80 | size: 25
+Thu Mar  6 22:59:23 2025: DEBUG (src/lib/json.c:394): in parseArr
+	src: ' "This is valid ' | off: 0 | size: 24
+Thu Mar  6 22:59:23 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"This is valid j' | off: 1 | size: 23
+Thu Mar  6 22:59:23 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'This is valid js' | off: 2 | size: 22
+Thu Mar  6 22:59:23 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ]' | off: 21 | size: 22
+	res (count == 1):
+		{ type: 3, off: 2, len: 18, size: 1 }
+	pinfo: { status: 0, line: 1, col: 21, off: 21, tab: 1 }
+Thu Mar  6 22:59:23 2025: DEBUG (src/lib/json.c:441): exiting parseArr
+	src: '' | off: 45 | size: 24
+	res (count == 2):
+		{ type: 2, off: 0, len: 1, size: 2 }
+		{ type: 3, off: 2, len: 18, size: 1 }
+	pinfo: { status: 0, line: 1, col: 45, off: 45, tab: 1 }
+On index 0
+On index 1
+On index 2
+
+Thu Mar  6 22:59:23 2025: DEBUG (src/lib/json.c:466): STARTING CALL
+	src: '{ "This is": "al' | off: 45 | size: 33
+Thu Mar  6 22:59:23 2025: DEBUG (src/lib/json.c:285): in parseObj
+	src: ' "This is": "als' | off: 0 | size: 32
+Thu Mar  6 22:59:23 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'This is": "also ' | off: 2 | size: 30
+Thu Mar  6 22:59:23 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ': "also valid js' | off: 10 | size: 30
+	res (count == 1):
+		{ type: 3, off: 2, len: 7, size: 1 }
+	pinfo: { status: 0, line: 1, col: 9, off: 10, tab: 1 }
+Thu Mar  6 22:59:23 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"also valid json' | off: 12 | size: 20
+Thu Mar  6 22:59:23 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'also valid json"' | off: 13 | size: 19
+Thu Mar  6 22:59:23 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' }' | off: 29 | size: 19
+	res (count == 1):
+		{ type: 3, off: 13, len: 15, size: 1 }
+	pinfo: { status: 0, line: 1, col: 27, off: 29, tab: 1 }
+Thu Mar  6 22:59:23 2025: DEBUG (src/lib/json.c:364): exiting parseObj
+	src: '' | off: 61 | size: 32
+	res (count == 3):
+		{ type: 1, off: 0, len: 1, size: 3 }
+		{ type: 8, off: 2, len: 7, size: 2 }
+		{ type: 3, off: 13, len: 15, size: 1 }
+	pinfo: { status: 0, line: 1, col: 59, off: 61, tab: 1 }
+On index 0
+On index 1
+On index 2
+Assertion (file build/tests_src_out/test_json_read.c, line 102) failed (13 operator_eq 14)
+
+Failure
+
+========================================
+	Test test_memory.c
+
+Success
+
+========================================
+	Conclusions
+
+1 out of
+ 4 tests failed
+
+========================================
+	Test test_http.c
+
+Success
+
+========================================
+	Test boilerplate_test.c
+
+Success
+
+========================================
+	Test test_json_read.c
+
+
+Thu Mar  6 23:00:01 2025: DEBUG (src/lib/json.c:470): STARTING CALL
+	src: 'This is not vali' | off: 0 | size: 23
+
+Thu Mar  6 23:00:01 2025: DEBUG (src/lib/json.c:470): STARTING CALL
+	src: '[ "I have an unt' | off: 0 | size: 34
+Thu Mar  6 23:00:01 2025: DEBUG (src/lib/json.c:396): in parseArr
+	src: ' "I have an unte' | off: 0 | size: 33
+Thu Mar  6 23:00:01 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"I have an unter' | off: 1 | size: 32
+Thu Mar  6 23:00:01 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'I have an unterm' | off: 2 | size: 31
+Thu Mar  6 23:00:01 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ' | off: 31 | size: 31
+	res (count == 1):
+		{ type: 3, off: 2, len: 28, size: 1 }
+	pinfo: { status: 0, line: 1, col: 31, off: 31, tab: 1 }
+
+Thu Mar  6 23:00:01 2025: DEBUG (src/lib/json.c:470): STARTING CALL
+	src: '{ "I also": "hav' | off: 64 | size: 42
+Thu Mar  6 23:00:01 2025: DEBUG (src/lib/json.c:285): in parseObj
+	src: ' "I also": "have' | off: 0 | size: 41
+Thu Mar  6 23:00:01 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'I also": "have a' | off: 2 | size: 39
+Thu Mar  6 23:00:01 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ': "have an unter' | off: 9 | size: 39
+	res (count == 1):
+		{ type: 3, off: 2, len: 6, size: 1 }
+	pinfo: { status: 0, line: 1, col: 8, off: 9, tab: 1 }
+Thu Mar  6 23:00:01 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"have an untermi' | off: 11 | size: 30
+Thu Mar  6 23:00:01 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'have an untermin' | off: 12 | size: 29
+Thu Mar  6 23:00:01 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ' | off: 39 | size: 29
+	res (count == 1):
+		{ type: 3, off: 12, len: 26, size: 1 }
+	pinfo: { status: 0, line: 1, col: 37, off: 39, tab: 1 }
+
+Thu Mar  6 23:00:01 2025: DEBUG (src/lib/json.c:470): STARTING CALL
+	src: '[ "This is valid' | off: 80 | size: 25
+Thu Mar  6 23:00:01 2025: DEBUG (src/lib/json.c:396): in parseArr
+	src: ' "This is valid ' | off: 0 | size: 24
+Thu Mar  6 23:00:01 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"This is valid j' | off: 1 | size: 23
+Thu Mar  6 23:00:01 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'This is valid js' | off: 2 | size: 22
+Thu Mar  6 23:00:01 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ]' | off: 21 | size: 22
+	res (count == 1):
+		{ type: 3, off: 2, len: 18, size: 1 }
+	pinfo: { status: 0, line: 1, col: 21, off: 21, tab: 1 }
+Thu Mar  6 23:00:01 2025: DEBUG (src/lib/json.c:445): exiting parseArr
+	src: '' | off: 45 | size: 24
+	res (count == 2):
+		{ type: 2, off: 0, len: 1, size: 2 }
+		{ type: 3, off: 2, len: 18, size: 1 }
+	pinfo: { status: 0, line: 1, col: 45, off: 45, tab: 1 }
+On index 0
+On index 1
+On index 2
+
+Thu Mar  6 23:00:01 2025: DEBUG (src/lib/json.c:470): STARTING CALL
+	src: '{ "This is": "al' | off: 45 | size: 33
+Thu Mar  6 23:00:01 2025: DEBUG (src/lib/json.c:285): in parseObj
+	src: ' "This is": "als' | off: 0 | size: 32
+Thu Mar  6 23:00:01 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'This is": "also ' | off: 2 | size: 30
+Thu Mar  6 23:00:01 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ': "also valid js' | off: 10 | size: 30
+	res (count == 1):
+		{ type: 3, off: 2, len: 7, size: 1 }
+	pinfo: { status: 0, line: 1, col: 9, off: 10, tab: 1 }
+Thu Mar  6 23:00:01 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"also valid json' | off: 12 | size: 20
+Thu Mar  6 23:00:01 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'also valid json"' | off: 13 | size: 19
+Thu Mar  6 23:00:01 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' }' | off: 29 | size: 19
+	res (count == 1):
+		{ type: 3, off: 13, len: 15, size: 1 }
+	pinfo: { status: 0, line: 1, col: 27, off: 29, tab: 1 }
+Thu Mar  6 23:00:01 2025: DEBUG (src/lib/json.c:366): exiting parseObj
+	src: '' | off: 61 | size: 32
+	res (count == 3):
+		{ type: 1, off: 0, len: 1, size: 3 }
+		{ type: 8, off: 2, len: 7, size: 2 }
+		{ type: 3, off: 13, len: 15, size: 1 }
+	pinfo: { status: 0, line: 1, col: 59, off: 61, tab: 1 }
+On index 0
+On index 1
+On index 2
+Assertion (file build/tests_src_out/test_json_read.c, line 102) failed (13 operator_eq 14)
+
+Failure
+
+========================================
+	Test test_memory.c
+
+Success
+
+========================================
+	Conclusions
+
+1 out of
+ 4 tests failed
+
+========================================
+	Test test_http.c
+
+Success
+
+========================================
+	Test boilerplate_test.c
+
+Success
+
+========================================
+	Test test_json_read.c
+
+
+Thu Mar  6 23:02:56 2025: DEBUG (src/lib/json.c:470): STARTING CALL
+	src: 'This is not vali' | off: 0 | size: 23
+
+Thu Mar  6 23:02:56 2025: DEBUG (src/lib/json.c:470): STARTING CALL
+	src: '[ "I have an unt' | off: 1 | size: 34
+Thu Mar  6 23:02:56 2025: DEBUG (src/lib/json.c:396): in parseArr
+	src: ' "I have an unte' | off: 1 | size: 33
+Thu Mar  6 23:02:56 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"I have an unter' | off: 2 | size: 32
+Thu Mar  6 23:02:56 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'I have an unterm' | off: 3 | size: 31
+Thu Mar  6 23:02:56 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ' | off: 32 | size: 31
+	res (count == 1):
+		{ type: 3, off: 3, len: 28, size: 1 }
+	pinfo: { status: 0, line: 1, col: 31, off: 32, tab: 1 }
+
+Thu Mar  6 23:02:56 2025: DEBUG (src/lib/json.c:470): STARTING CALL
+	src: '{ "I also": "hav' | off: 65 | size: 42
+Thu Mar  6 23:02:56 2025: DEBUG (src/lib/json.c:285): in parseObj
+	src: ' "I also": "have' | off: 1 | size: 41
+Thu Mar  6 23:02:56 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'I also": "have a' | off: 3 | size: 39
+Thu Mar  6 23:02:56 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ': "have an unter' | off: 10 | size: 39
+	res (count == 1):
+		{ type: 3, off: 3, len: 6, size: 1 }
+	pinfo: { status: 0, line: 1, col: 8, off: 10, tab: 1 }
+Thu Mar  6 23:02:56 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"have an untermi' | off: 12 | size: 30
+Thu Mar  6 23:02:56 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'have an untermin' | off: 13 | size: 29
+Thu Mar  6 23:02:56 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ' | off: 40 | size: 29
+	res (count == 1):
+		{ type: 3, off: 13, len: 26, size: 1 }
+	pinfo: { status: 0, line: 1, col: 37, off: 40, tab: 1 }
+
+Thu Mar  6 23:02:56 2025: DEBUG (src/lib/json.c:470): STARTING CALL
+	src: '[ "This is valid' | off: 81 | size: 25
+Thu Mar  6 23:02:56 2025: DEBUG (src/lib/json.c:396): in parseArr
+	src: ' "This is valid ' | off: 1 | size: 24
+Thu Mar  6 23:02:56 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"This is valid j' | off: 2 | size: 23
+Thu Mar  6 23:02:56 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'This is valid js' | off: 3 | size: 22
+Thu Mar  6 23:02:56 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ]' | off: 22 | size: 22
+	res (count == 1):
+		{ type: 3, off: 3, len: 18, size: 1 }
+	pinfo: { status: 0, line: 1, col: 21, off: 22, tab: 1 }
+Thu Mar  6 23:02:56 2025: DEBUG (src/lib/json.c:445): exiting parseArr
+	src: '' | off: 46 | size: 24
+	res (count == 2):
+		{ type: 2, off: 1, len: 1, size: 2 }
+		{ type: 3, off: 3, len: 18, size: 1 }
+	pinfo: { status: 0, line: 1, col: 45, off: 46, tab: 1 }
+On index 0
+Assertion (file build/tests_src_out/test_json_read.c, line 84) failed (1 operator_eq 0)
+
+Failure
+
+========================================
+	Test test_memory.c
+
+Success
+
+========================================
+	Conclusions
+
+1 out of
+ 4 tests failed
+
+========================================
+	Test test_http.c
+
+Success
+
+========================================
+	Test boilerplate_test.c
+
+Success
+
+========================================
+	Test test_json_read.c
+
+Success
+
+========================================
+	Test test_memory.c
+
+Success
+
+========================================
+	Conclusions
+
+4 test(s) succeeded
+
+
+========================================
+	Test test_http.c
+
+Success
+
+========================================
+	Test boilerplate_test.c
+
+Success
+
+========================================
+	Test test_json_read.c
+
+Success
+
+========================================
+	Test test_memory.c
+
+Success
+
+========================================
+	Conclusions
+
+4 test(s) succeeded
+
+
+========================================
+	Test test_http.c
+
+Success
+
+========================================
+	Test boilerplate_test.c
+
+Success
+
+========================================
+	Test test_json_read.c
+
+
+Thu Mar  6 23:14:01 2025: DEBUG (src/lib/json.c:474): STARTING CALL
+	src: 'This is not vali' | off: 0 | size: 23
+
+Thu Mar  6 23:14:01 2025: DEBUG (src/lib/json.c:474): STARTING CALL
+	src: '[ "I have an unt' | off: 1 | size: 34
+Thu Mar  6 23:14:01 2025: DEBUG (src/lib/json.c:398): in parseArr
+	src: ' "I have an unte' | off: 1 | size: 33
+Thu Mar  6 23:14:01 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"I have an unter' | off: 2 | size: 32
+Thu Mar  6 23:14:01 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'I have an unterm' | off: 3 | size: 31
+Thu Mar  6 23:14:01 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ' | off: 32 | size: 31
+	res (count == 1):
+		{ type: 3, off: 3, len: 28, size: 1 }
+	pinfo: { status: 0, line: 1, col: 32, off: 32, tab: 1 }
+
+Thu Mar  6 23:14:01 2025: DEBUG (src/lib/json.c:474): STARTING CALL
+	src: '{ "I also": "hav' | off: 65 | size: 42
+Thu Mar  6 23:14:01 2025: DEBUG (src/lib/json.c:285): in parseObj
+	src: ' "I also": "have' | off: 1 | size: 41
+Thu Mar  6 23:14:01 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'I also": "have a' | off: 3 | size: 39
+Thu Mar  6 23:14:01 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ': "have an unter' | off: 10 | size: 39
+	res (count == 1):
+		{ type: 3, off: 3, len: 6, size: 1 }
+	pinfo: { status: 0, line: 1, col: 9, off: 10, tab: 1 }
+Thu Mar  6 23:14:01 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"have an untermi' | off: 12 | size: 30
+Thu Mar  6 23:14:01 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'have an untermin' | off: 13 | size: 29
+Thu Mar  6 23:14:01 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ' | off: 40 | size: 29
+	res (count == 1):
+		{ type: 3, off: 13, len: 26, size: 1 }
+	pinfo: { status: 0, line: 1, col: 38, off: 40, tab: 1 }
+
+Thu Mar  6 23:14:01 2025: DEBUG (src/lib/json.c:474): STARTING CALL
+	src: '[ "This is valid' | off: 81 | size: 25
+Thu Mar  6 23:14:01 2025: DEBUG (src/lib/json.c:398): in parseArr
+	src: ' "This is valid ' | off: 1 | size: 24
+Thu Mar  6 23:14:01 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"This is valid j' | off: 2 | size: 23
+Thu Mar  6 23:14:01 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'This is valid js' | off: 3 | size: 22
+Thu Mar  6 23:14:01 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ]' | off: 22 | size: 22
+	res (count == 1):
+		{ type: 3, off: 3, len: 18, size: 1 }
+	pinfo: { status: 0, line: 1, col: 22, off: 22, tab: 1 }
+Thu Mar  6 23:14:01 2025: DEBUG (src/lib/json.c:449): exiting parseArr
+	src: '' | off: 46 | size: 24
+	res (count == 2):
+		{ type: 2, off: 0, len: 1, size: 2 }
+		{ type: 3, off: 3, len: 18, size: 1 }
+	pinfo: { status: 0, line: 1, col: 46, off: 46, tab: 1 }
+On index 0
+On index 1
+On index 2
+
+Thu Mar  6 23:14:01 2025: DEBUG (src/lib/json.c:474): STARTING CALL
+	src: '{ "This is": "al' | off: 46 | size: 33
+Thu Mar  6 23:14:01 2025: DEBUG (src/lib/json.c:285): in parseObj
+	src: ' "This is": "als' | off: 1 | size: 32
+Thu Mar  6 23:14:01 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'This is": "also ' | off: 3 | size: 30
+Thu Mar  6 23:14:01 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ': "also valid js' | off: 11 | size: 30
+	res (count == 1):
+		{ type: 3, off: 3, len: 7, size: 1 }
+	pinfo: { status: 0, line: 1, col: 10, off: 11, tab: 1 }
+Thu Mar  6 23:14:01 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"also valid json' | off: 13 | size: 20
+Thu Mar  6 23:14:01 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'also valid json"' | off: 14 | size: 19
+Thu Mar  6 23:14:01 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' }' | off: 30 | size: 19
+	res (count == 1):
+		{ type: 3, off: 14, len: 15, size: 1 }
+	pinfo: { status: 0, line: 1, col: 28, off: 30, tab: 1 }
+Thu Mar  6 23:14:01 2025: DEBUG (src/lib/json.c:368): exiting parseObj
+	src: '' | off: 62 | size: 32
+	res (count == 3):
+		{ type: 1, off: 0, len: 1, size: 3 }
+		{ type: 8, off: 3, len: 7, size: 2 }
+		{ type: 3, off: 14, len: 15, size: 1 }
+	pinfo: { status: 0, line: 1, col: 60, off: 62, tab: 1 }
+On index 0
+On index 1
+On index 2
+On index 3
+
+Thu Mar  6 23:14:01 2025: DEBUG (src/lib/json.c:474): STARTING CALL
+	src: '  
+ {	"This is":' | off: 62 | size: 42
+Assertion (file build/tests_src_out/test_json_read.c, line 125) failed (1 operator_eq 0)
+
+Failure
+
+========================================
+	Test test_memory.c
+
+Success
+
+========================================
+	Conclusions
+
+1 out of
+ 4 tests failed
+
+========================================
+	Test test_http.c
+
+Success
+
+========================================
+	Test boilerplate_test.c
+
+Success
+
+========================================
+	Test test_json_read.c
+
+
+Thu Mar  6 23:16:42 2025: DEBUG (src/lib/json.c:474): STARTING CALL
+	src: 'This is not vali' | off: 0 | size: 23
+
+Thu Mar  6 23:16:42 2025: DEBUG (src/lib/json.c:474): STARTING CALL
+	src: '[ "I have an unt' | off: 1 | size: 34
+Thu Mar  6 23:16:42 2025: DEBUG (src/lib/json.c:398): in parseArr
+	src: ' "I have an unte' | off: 1 | size: 33
+Thu Mar  6 23:16:42 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"I have an unter' | off: 2 | size: 32
+Thu Mar  6 23:16:42 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'I have an unterm' | off: 3 | size: 31
+Thu Mar  6 23:16:42 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ' | off: 32 | size: 31
+	res (count == 1):
+		{ type: 3, off: 3, len: 28, size: 1 }
+	pinfo: { status: 0, line: 1, col: 32, off: 32, tab: 1 }
+
+Thu Mar  6 23:16:42 2025: DEBUG (src/lib/json.c:474): STARTING CALL
+	src: '{ "I also": "hav' | off: 65 | size: 42
+Thu Mar  6 23:16:42 2025: DEBUG (src/lib/json.c:285): in parseObj
+	src: ' "I also": "have' | off: 1 | size: 41
+Thu Mar  6 23:16:42 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'I also": "have a' | off: 3 | size: 39
+Thu Mar  6 23:16:42 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ': "have an unter' | off: 10 | size: 39
+	res (count == 1):
+		{ type: 3, off: 3, len: 6, size: 1 }
+	pinfo: { status: 0, line: 1, col: 9, off: 10, tab: 1 }
+Thu Mar  6 23:16:42 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"have an untermi' | off: 12 | size: 30
+Thu Mar  6 23:16:42 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'have an untermin' | off: 13 | size: 29
+Thu Mar  6 23:16:42 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ' | off: 40 | size: 29
+	res (count == 1):
+		{ type: 3, off: 13, len: 26, size: 1 }
+	pinfo: { status: 0, line: 1, col: 38, off: 40, tab: 1 }
+
+Thu Mar  6 23:16:42 2025: DEBUG (src/lib/json.c:474): STARTING CALL
+	src: '[ "This is valid' | off: 81 | size: 25
+Thu Mar  6 23:16:42 2025: DEBUG (src/lib/json.c:398): in parseArr
+	src: ' "This is valid ' | off: 1 | size: 24
+Thu Mar  6 23:16:42 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"This is valid j' | off: 2 | size: 23
+Thu Mar  6 23:16:42 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'This is valid js' | off: 3 | size: 22
+Thu Mar  6 23:16:42 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ]' | off: 22 | size: 22
+	res (count == 1):
+		{ type: 3, off: 3, len: 18, size: 1 }
+	pinfo: { status: 0, line: 1, col: 22, off: 22, tab: 1 }
+Thu Mar  6 23:16:42 2025: DEBUG (src/lib/json.c:449): exiting parseArr
+	src: '' | off: 46 | size: 24
+	res (count == 2):
+		{ type: 2, off: 0, len: 1, size: 2 }
+		{ type: 3, off: 3, len: 18, size: 1 }
+	pinfo: { status: 0, line: 1, col: 46, off: 46, tab: 1 }
+On index 0
+On index 1
+On index 2
+
+Thu Mar  6 23:16:42 2025: DEBUG (src/lib/json.c:474): STARTING CALL
+	src: '{ "This is": "al' | off: 46 | size: 33
+Thu Mar  6 23:16:42 2025: DEBUG (src/lib/json.c:285): in parseObj
+	src: ' "This is": "als' | off: 1 | size: 32
+Thu Mar  6 23:16:42 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'This is": "also ' | off: 3 | size: 30
+Thu Mar  6 23:16:42 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ': "also valid js' | off: 11 | size: 30
+	res (count == 1):
+		{ type: 3, off: 3, len: 7, size: 1 }
+	pinfo: { status: 0, line: 1, col: 10, off: 11, tab: 1 }
+Thu Mar  6 23:16:42 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"also valid json' | off: 13 | size: 20
+Thu Mar  6 23:16:42 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'also valid json"' | off: 14 | size: 19
+Thu Mar  6 23:16:42 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' }' | off: 30 | size: 19
+	res (count == 1):
+		{ type: 3, off: 14, len: 15, size: 1 }
+	pinfo: { status: 0, line: 1, col: 28, off: 30, tab: 1 }
+Thu Mar  6 23:16:42 2025: DEBUG (src/lib/json.c:368): exiting parseObj
+	src: '' | off: 62 | size: 32
+	res (count == 3):
+		{ type: 1, off: 0, len: 1, size: 3 }
+		{ type: 8, off: 3, len: 7, size: 2 }
+		{ type: 3, off: 14, len: 15, size: 1 }
+	pinfo: { status: 0, line: 1, col: 60, off: 62, tab: 1 }
+On index 0
+On index 1
+On index 2
+On index 3
+
+Thu Mar  6 23:16:42 2025: DEBUG (src/lib/json.c:474): STARTING CALL
+	src: '  
+ {	"This is":' | off: 62 | size: 42
+Assertion (file build/tests_src_out/test_json_read.c, line 125) failed (1 operator_eq 0)
+
+Failure
+
+========================================
+	Test test_memory.c
+
+Success
+
+========================================
+	Conclusions
+
+1 out of
+ 4 tests failed
+
+========================================
+	Test test_http.c
+
+Success
+
+========================================
+	Test boilerplate_test.c
+
+Success
+
+========================================
+	Test test_json_read.c
+
+
+Thu Mar  6 23:17:05 2025: DEBUG (src/lib/json.c:474): STARTING CALL
+	src: 'This is not vali' | off: 0 | size: 23
+
+Thu Mar  6 23:17:05 2025: DEBUG (src/lib/json.c:474): STARTING CALL
+	src: '[ "I have an unt' | off: 1 | size: 34
+Assertion (file build/tests_src_out/test_json_read.c, line 78) failed (1 operator_eq 5)
+
+Failure
+
+========================================
+	Test test_memory.c
+
+Success
+
+========================================
+	Conclusions
+
+1 out of
+ 4 tests failed
+
+========================================
+	Test test_http.c
+
+Success
+
+========================================
+	Test boilerplate_test.c
+
+Success
+
+========================================
+	Test test_json_read.c
+
+
+Thu Mar  6 23:17:34 2025: DEBUG (src/lib/json.c:474): STARTING CALL
+	src: 'This is not vali' | off: 0 | size: 23
+
+Thu Mar  6 23:17:34 2025: DEBUG (src/lib/json.c:474): STARTING CALL
+	src: '[ "I have an unt' | off: 1 | size: 34
+Thu Mar  6 23:17:34 2025: DEBUG (src/lib/json.c:398): in parseArr
+	src: ' "I have an unte' | off: 1 | size: 33
+Thu Mar  6 23:17:34 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"I have an unter' | off: 2 | size: 32
+Thu Mar  6 23:17:34 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'I have an unterm' | off: 3 | size: 31
+Thu Mar  6 23:17:34 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ' | off: 32 | size: 31
+	res (count == 1):
+		{ type: 3, off: 3, len: 28, size: 1 }
+	pinfo: { status: 0, line: 1, col: 32, off: 32, tab: 1 }
+
+Thu Mar  6 23:17:34 2025: DEBUG (src/lib/json.c:474): STARTING CALL
+	src: '{ "I also": "hav' | off: 65 | size: 42
+Thu Mar  6 23:17:34 2025: DEBUG (src/lib/json.c:285): in parseObj
+	src: ' "I also": "have' | off: 1 | size: 41
+Thu Mar  6 23:17:34 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'I also": "have a' | off: 3 | size: 39
+Thu Mar  6 23:17:34 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ': "have an unter' | off: 10 | size: 39
+	res (count == 1):
+		{ type: 3, off: 3, len: 6, size: 1 }
+	pinfo: { status: 0, line: 1, col: 9, off: 10, tab: 1 }
+Thu Mar  6 23:17:34 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"have an untermi' | off: 12 | size: 30
+Thu Mar  6 23:17:34 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'have an untermin' | off: 13 | size: 29
+Thu Mar  6 23:17:34 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ' | off: 40 | size: 29
+	res (count == 1):
+		{ type: 3, off: 13, len: 26, size: 1 }
+	pinfo: { status: 0, line: 1, col: 38, off: 40, tab: 1 }
+
+Thu Mar  6 23:17:34 2025: DEBUG (src/lib/json.c:474): STARTING CALL
+	src: '[ "This is valid' | off: 81 | size: 25
+Thu Mar  6 23:17:34 2025: DEBUG (src/lib/json.c:398): in parseArr
+	src: ' "This is valid ' | off: 1 | size: 24
+Thu Mar  6 23:17:34 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"This is valid j' | off: 2 | size: 23
+Thu Mar  6 23:17:34 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'This is valid js' | off: 3 | size: 22
+Thu Mar  6 23:17:34 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ]' | off: 22 | size: 22
+	res (count == 1):
+		{ type: 3, off: 3, len: 18, size: 1 }
+	pinfo: { status: 0, line: 1, col: 22, off: 22, tab: 1 }
+Thu Mar  6 23:17:34 2025: DEBUG (src/lib/json.c:449): exiting parseArr
+	src: '' | off: 46 | size: 24
+	res (count == 2):
+		{ type: 2, off: 0, len: 1, size: 2 }
+		{ type: 3, off: 3, len: 18, size: 1 }
+	pinfo: { status: 0, line: 1, col: 46, off: 46, tab: 1 }
+On index 0
+On index 1
+On index 2
+
+Thu Mar  6 23:17:34 2025: DEBUG (src/lib/json.c:474): STARTING CALL
+	src: '{ "This is": "al' | off: 46 | size: 33
+Thu Mar  6 23:17:34 2025: DEBUG (src/lib/json.c:285): in parseObj
+	src: ' "This is": "als' | off: 1 | size: 32
+Thu Mar  6 23:17:34 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'This is": "also ' | off: 3 | size: 30
+Thu Mar  6 23:17:34 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ': "also valid js' | off: 11 | size: 30
+	res (count == 1):
+		{ type: 3, off: 3, len: 7, size: 1 }
+	pinfo: { status: 0, line: 1, col: 10, off: 11, tab: 1 }
+Thu Mar  6 23:17:34 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"also valid json' | off: 13 | size: 20
+Thu Mar  6 23:17:34 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'also valid json"' | off: 14 | size: 19
+Thu Mar  6 23:17:34 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' }' | off: 30 | size: 19
+	res (count == 1):
+		{ type: 3, off: 14, len: 15, size: 1 }
+	pinfo: { status: 0, line: 1, col: 28, off: 30, tab: 1 }
+Thu Mar  6 23:17:34 2025: DEBUG (src/lib/json.c:368): exiting parseObj
+	src: '' | off: 62 | size: 32
+	res (count == 3):
+		{ type: 1, off: 0, len: 1, size: 3 }
+		{ type: 8, off: 3, len: 7, size: 2 }
+		{ type: 3, off: 14, len: 15, size: 1 }
+	pinfo: { status: 0, line: 1, col: 60, off: 62, tab: 1 }
+On index 0
+On index 1
+On index 2
+On index 3
+
+Thu Mar  6 23:17:34 2025: DEBUG (src/lib/json.c:474): STARTING CALL
+	src: '  
+ {	"This is":' | off: 62 | size: 42
+Thu Mar  6 23:17:34 2025: DEBUG (src/lib/json.c:285): in parseObj
+	src: '	"This is": 
+"a' | off: 5 | size: 37
+Thu Mar  6 23:17:34 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'This is": 
+"als' | off: 7 | size: 35
+Thu Mar  6 23:17:34 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ': 
+"also valid ' | off: 15 | size: 35
+	res (count == 1):
+		{ type: 3, off: 7, len: 7, size: 1 }
+	pinfo: { status: 0, line: 2, col: 12, off: 15, tab: 1 }
+Thu Mar  6 23:17:34 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"also valid json' | off: 19 | size: 23
+Thu Mar  6 23:17:34 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'also valid json"' | off: 20 | size: 22
+Thu Mar  6 23:17:34 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: '  }  ' | off: 36 | size: 22
+	res (count == 1):
+		{ type: 3, off: 20, len: 15, size: 1 }
+	pinfo: { status: 0, line: 3, col: 18, off: 36, tab: 1 }
+Thu Mar  6 23:17:34 2025: DEBUG (src/lib/json.c:368): exiting parseObj
+	src: '  ' | off: 72 | size: 37
+	res (count == 3):
+		{ type: 1, off: 4, len: 1, size: 3 }
+		{ type: 8, off: 7, len: 7, size: 2 }
+		{ type: 3, off: 20, len: 15, size: 1 }
+	pinfo: { status: 0, line: 3, col: 54, off: 72, tab: 1 }
+Assertion (file build/tests_src_out/test_json_read.c, line 126) failed (35 operator_eq 41)
+
+Failure
+
+========================================
+	Test test_memory.c
+
+Success
+
+========================================
+	Conclusions
+
+1 out of
+ 4 tests failed
+
+========================================
+	Test test_http.c
+
+Success
+
+========================================
+	Test boilerplate_test.c
+
+Success
+
+========================================
+	Test test_json_read.c
+
+
+Thu Mar  6 23:18:34 2025: DEBUG (src/lib/json.c:474): STARTING CALL
+	src: 'This is not vali' | off: 0 | size: 23
+
+Thu Mar  6 23:18:34 2025: DEBUG (src/lib/json.c:474): STARTING CALL
+	src: '[ "I have an unt' | off: 1 | size: 34
+Thu Mar  6 23:18:34 2025: DEBUG (src/lib/json.c:398): in parseArr
+	src: ' "I have an unte' | off: 1 | size: 33
+Thu Mar  6 23:18:34 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"I have an unter' | off: 2 | size: 32
+Thu Mar  6 23:18:34 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'I have an unterm' | off: 3 | size: 31
+Thu Mar  6 23:18:34 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ' | off: 32 | size: 31
+	res (count == 1):
+		{ type: 3, off: 3, len: 28, size: 1 }
+	pinfo: { status: 0, line: 1, col: 32, off: 32, tab: 1 }
+
+Thu Mar  6 23:18:34 2025: DEBUG (src/lib/json.c:474): STARTING CALL
+	src: '{ "I also": "hav' | off: 65 | size: 42
+Thu Mar  6 23:18:34 2025: DEBUG (src/lib/json.c:285): in parseObj
+	src: ' "I also": "have' | off: 1 | size: 41
+Thu Mar  6 23:18:34 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'I also": "have a' | off: 3 | size: 39
+Thu Mar  6 23:18:34 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ': "have an unter' | off: 10 | size: 39
+	res (count == 1):
+		{ type: 3, off: 3, len: 6, size: 1 }
+	pinfo: { status: 0, line: 1, col: 9, off: 10, tab: 1 }
+Thu Mar  6 23:18:34 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"have an untermi' | off: 12 | size: 30
+Thu Mar  6 23:18:34 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'have an untermin' | off: 13 | size: 29
+Thu Mar  6 23:18:34 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ' | off: 40 | size: 29
+	res (count == 1):
+		{ type: 3, off: 13, len: 26, size: 1 }
+	pinfo: { status: 0, line: 1, col: 38, off: 40, tab: 1 }
+
+Thu Mar  6 23:18:34 2025: DEBUG (src/lib/json.c:474): STARTING CALL
+	src: '[ "This is valid' | off: 81 | size: 25
+Thu Mar  6 23:18:34 2025: DEBUG (src/lib/json.c:398): in parseArr
+	src: ' "This is valid ' | off: 1 | size: 24
+Thu Mar  6 23:18:34 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"This is valid j' | off: 2 | size: 23
+Thu Mar  6 23:18:34 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'This is valid js' | off: 3 | size: 22
+Thu Mar  6 23:18:34 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ]' | off: 22 | size: 22
+	res (count == 1):
+		{ type: 3, off: 3, len: 18, size: 1 }
+	pinfo: { status: 0, line: 1, col: 22, off: 22, tab: 1 }
+Thu Mar  6 23:18:34 2025: DEBUG (src/lib/json.c:449): exiting parseArr
+	src: '' | off: 46 | size: 24
+	res (count == 2):
+		{ type: 2, off: 0, len: 1, size: 2 }
+		{ type: 3, off: 3, len: 18, size: 1 }
+	pinfo: { status: 0, line: 1, col: 46, off: 46, tab: 1 }
+On index 0
+On index 1
+On index 2
+
+Thu Mar  6 23:18:34 2025: DEBUG (src/lib/json.c:474): STARTING CALL
+	src: '{ "This is": "al' | off: 46 | size: 33
+Thu Mar  6 23:18:34 2025: DEBUG (src/lib/json.c:285): in parseObj
+	src: ' "This is": "als' | off: 1 | size: 32
+Thu Mar  6 23:18:34 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'This is": "also ' | off: 3 | size: 30
+Thu Mar  6 23:18:34 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ': "also valid js' | off: 11 | size: 30
+	res (count == 1):
+		{ type: 3, off: 3, len: 7, size: 1 }
+	pinfo: { status: 0, line: 1, col: 10, off: 11, tab: 1 }
+Thu Mar  6 23:18:34 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"also valid json' | off: 13 | size: 20
+Thu Mar  6 23:18:34 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'also valid json"' | off: 14 | size: 19
+Thu Mar  6 23:18:34 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' }' | off: 30 | size: 19
+	res (count == 1):
+		{ type: 3, off: 14, len: 15, size: 1 }
+	pinfo: { status: 0, line: 1, col: 28, off: 30, tab: 1 }
+Thu Mar  6 23:18:34 2025: DEBUG (src/lib/json.c:368): exiting parseObj
+	src: '' | off: 62 | size: 32
+	res (count == 3):
+		{ type: 1, off: 0, len: 1, size: 3 }
+		{ type: 8, off: 3, len: 7, size: 2 }
+		{ type: 3, off: 14, len: 15, size: 1 }
+	pinfo: { status: 0, line: 1, col: 60, off: 62, tab: 1 }
+On index 0
+On index 1
+On index 2
+On index 3
+
+Thu Mar  6 23:18:34 2025: DEBUG (src/lib/json.c:474): STARTING CALL
+	src: '  
+ {	"This is":' | off: 62 | size: 42
+Thu Mar  6 23:18:34 2025: DEBUG (src/lib/json.c:285): in parseObj
+	src: '	"This is": 
+"a' | off: 5 | size: 37
+Thu Mar  6 23:18:34 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'This is": 
+"als' | off: 7 | size: 35
+Thu Mar  6 23:18:34 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ': 
+"also valid ' | off: 15 | size: 35
+	res (count == 1):
+		{ type: 3, off: 7, len: 7, size: 1 }
+	pinfo: { status: 0, line: 2, col: 12, off: 15, tab: 1 }
+Thu Mar  6 23:18:34 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"also valid json' | off: 19 | size: 23
+Thu Mar  6 23:18:34 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'also valid json"' | off: 20 | size: 22
+Thu Mar  6 23:18:34 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: '  }  ' | off: 36 | size: 22
+	res (count == 1):
+		{ type: 3, off: 20, len: 15, size: 1 }
+	pinfo: { status: 0, line: 3, col: 18, off: 36, tab: 1 }
+Thu Mar  6 23:18:34 2025: DEBUG (src/lib/json.c:368): exiting parseObj
+	src: '  ' | off: 72 | size: 37
+	res (count == 3):
+		{ type: 1, off: 4, len: 1, size: 3 }
+		{ type: 8, off: 7, len: 7, size: 2 }
+		{ type: 3, off: 20, len: 15, size: 1 }
+	pinfo: { status: 0, line: 3, col: 54, off: 72, tab: 1 }
+Assertion (file build/tests_src_out/test_json_read.c, line 126) failed (39 operator_eq 41)
+
+Failure
+
+========================================
+	Test test_memory.c
+
+Success
+
+========================================
+	Conclusions
+
+1 out of
+ 4 tests failed
+
+========================================
+	Test test_http.c
+
+Success
+
+========================================
+	Test boilerplate_test.c
+
+Success
+
+========================================
+	Test test_json_read.c
+
+Success
+
+========================================
+	Test test_memory.c
+
+Success
+
+========================================
+	Conclusions
+
+4 test(s) succeeded
+
+
+========================================
+	Test test_http.c
+
+Success
+
+========================================
+	Test boilerplate_test.c
+
+Success
+
+========================================
+	Test test_json_read.c
+
+Success
+
+========================================
+	Test test_memory.c
+
+Success
+
+========================================
+	Conclusions
+
+4 test(s) succeeded
+
+
+========================================
+	Test test_http.c
+
+Success
+
+========================================
+	Test boilerplate_test.c
+
+Success
+
+========================================
+	Test test_json_read.c
+
+
+Thu Mar  6 23:24:40 2025: DEBUG (src/lib/json.c:474): STARTING CALL
+	src: 'This is not vali' | off: 0 | size: 23
+
+Thu Mar  6 23:24:40 2025: DEBUG (src/lib/json.c:474): STARTING CALL
+	src: '[ "I have an unt' | off: 1 | size: 34
+Thu Mar  6 23:24:40 2025: DEBUG (src/lib/json.c:398): in parseArr
+	src: ' "I have an unte' | off: 1 | size: 33
+Thu Mar  6 23:24:40 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"I have an unter' | off: 2 | size: 32
+Thu Mar  6 23:24:40 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'I have an unterm' | off: 3 | size: 31
+Thu Mar  6 23:24:40 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ' | off: 32 | size: 31
+	res (count == 1):
+		{ type: 3, off: 3, len: 28, size: 1 }
+	pinfo: { status: 0, line: 1, col: 32, off: 32, tab: 1 }
+
+Thu Mar  6 23:24:40 2025: DEBUG (src/lib/json.c:474): STARTING CALL
+	src: '{ "I also": "hav' | off: 65 | size: 42
+Thu Mar  6 23:24:40 2025: DEBUG (src/lib/json.c:285): in parseObj
+	src: ' "I also": "have' | off: 1 | size: 41
+Thu Mar  6 23:24:40 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'I also": "have a' | off: 3 | size: 39
+Thu Mar  6 23:24:40 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ': "have an unter' | off: 10 | size: 39
+	res (count == 1):
+		{ type: 3, off: 3, len: 6, size: 1 }
+	pinfo: { status: 0, line: 1, col: 9, off: 10, tab: 1 }
+Thu Mar  6 23:24:40 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"have an untermi' | off: 12 | size: 30
+Thu Mar  6 23:24:40 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'have an untermin' | off: 13 | size: 29
+Thu Mar  6 23:24:40 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ' | off: 40 | size: 29
+	res (count == 1):
+		{ type: 3, off: 13, len: 26, size: 1 }
+	pinfo: { status: 0, line: 1, col: 38, off: 40, tab: 1 }
+
+Thu Mar  6 23:24:40 2025: DEBUG (src/lib/json.c:474): STARTING CALL
+	src: '[ "This is valid' | off: 81 | size: 25
+Thu Mar  6 23:24:40 2025: DEBUG (src/lib/json.c:398): in parseArr
+	src: ' "This is valid ' | off: 1 | size: 24
+Thu Mar  6 23:24:40 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"This is valid j' | off: 2 | size: 23
+Thu Mar  6 23:24:40 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'This is valid js' | off: 3 | size: 22
+Thu Mar  6 23:24:40 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ]' | off: 22 | size: 22
+	res (count == 1):
+		{ type: 3, off: 3, len: 18, size: 1 }
+	pinfo: { status: 0, line: 1, col: 22, off: 22, tab: 1 }
+Thu Mar  6 23:24:40 2025: DEBUG (src/lib/json.c:449): exiting parseArr
+	src: '' | off: 46 | size: 24
+	res (count == 2):
+		{ type: 2, off: 0, len: 1, size: 2 }
+		{ type: 3, off: 3, len: 18, size: 1 }
+	pinfo: { status: 0, line: 1, col: 46, off: 46, tab: 1 }
+On index 0
+On index 1
+On index 2
+
+Thu Mar  6 23:24:40 2025: DEBUG (src/lib/json.c:474): STARTING CALL
+	src: '{ "This is": "al' | off: 46 | size: 33
+Thu Mar  6 23:24:40 2025: DEBUG (src/lib/json.c:285): in parseObj
+	src: ' "This is": "als' | off: 1 | size: 32
+Thu Mar  6 23:24:40 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'This is": "also ' | off: 3 | size: 30
+Thu Mar  6 23:24:40 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ': "also valid js' | off: 11 | size: 30
+	res (count == 1):
+		{ type: 3, off: 3, len: 7, size: 1 }
+	pinfo: { status: 0, line: 1, col: 10, off: 11, tab: 1 }
+Thu Mar  6 23:24:40 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"also valid json' | off: 13 | size: 20
+Thu Mar  6 23:24:40 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'also valid json"' | off: 14 | size: 19
+Thu Mar  6 23:24:40 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' }' | off: 30 | size: 19
+	res (count == 1):
+		{ type: 3, off: 14, len: 15, size: 1 }
+	pinfo: { status: 0, line: 1, col: 28, off: 30, tab: 1 }
+Thu Mar  6 23:24:40 2025: DEBUG (src/lib/json.c:368): exiting parseObj
+	src: '' | off: 62 | size: 32
+	res (count == 3):
+		{ type: 1, off: 0, len: 1, size: 3 }
+		{ type: 8, off: 3, len: 7, size: 2 }
+		{ type: 3, off: 14, len: 15, size: 1 }
+	pinfo: { status: 0, line: 1, col: 60, off: 62, tab: 1 }
+On index 0
+On index 1
+On index 2
+On index 3
+
+Thu Mar  6 23:24:40 2025: DEBUG (src/lib/json.c:474): STARTING CALL
+	src: '  
+ {	"This is":' | off: 62 | size: 42
+Thu Mar  6 23:24:40 2025: DEBUG (src/lib/json.c:285): in parseObj
+	src: '	"This is": 
+"a' | off: 5 | size: 37
+Thu Mar  6 23:24:40 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'This is": 
+"als' | off: 7 | size: 35
+Thu Mar  6 23:24:40 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ': 
+"also valid ' | off: 15 | size: 35
+	res (count == 1):
+		{ type: 3, off: 7, len: 7, size: 1 }
+	pinfo: { status: 0, line: 2, col: 12, off: 15, tab: 1 }
+Thu Mar  6 23:24:40 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"also valid json' | off: 19 | size: 23
+Thu Mar  6 23:24:40 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'also valid json"' | off: 20 | size: 22
+Thu Mar  6 23:24:40 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: '  }  ' | off: 36 | size: 22
+	res (count == 1):
+		{ type: 3, off: 20, len: 15, size: 1 }
+	pinfo: { status: 0, line: 3, col: 18, off: 36, tab: 1 }
+Thu Mar  6 23:24:40 2025: DEBUG (src/lib/json.c:368): exiting parseObj
+	src: '  ' | off: 72 | size: 37
+	res (count == 3):
+		{ type: 1, off: 4, len: 1, size: 3 }
+		{ type: 8, off: 7, len: 7, size: 2 }
+		{ type: 3, off: 20, len: 15, size: 1 }
+	pinfo: { status: 0, line: 3, col: 54, off: 72, tab: 1 }
+On index 0
+On index 1
+On index 2
+On index 3
+
+Thu Mar  6 23:24:40 2025: DEBUG (src/lib/json.c:474): STARTING CALL
+	src: '[ "This is", 
+"v' | off: 72 | size: 41
+Thu Mar  6 23:24:40 2025: DEBUG (src/lib/json.c:398): in parseArr
+	src: ' "This is", 
+"va' | off: 1 | size: 40
+Thu Mar  6 23:24:40 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"This is", 
+"val' | off: 2 | size: 39
+Thu Mar  6 23:24:40 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'This is", 
+"vali' | off: 3 | size: 38
+Thu Mar  6 23:24:40 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ', 
+"valid json",' | off: 11 | size: 38
+	res (count == 1):
+		{ type: 3, off: 3, len: 7, size: 1 }
+	pinfo: { status: 0, line: 1, col: 11, off: 11, tab: 1 }
+Thu Mar  6 23:24:40 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"valid json", 
+' | off: 14 | size: 27
+Thu Mar  6 23:24:40 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'valid json", 
+	' | off: 15 | size: 26
+Thu Mar  6 23:24:40 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ', 
+	-1.38e3 ]' | off: 26 | size: 26
+	res (count == 1):
+		{ type: 3, off: 15, len: 10, size: 1 }
+	pinfo: { status: 0, line: 2, col: 13, off: 26, tab: 1 }
+Thu Mar  6 23:24:40 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '-1.38e3 ]' | off: 31 | size: 10
+Thu Mar  6 23:24:40 2025: DEBUG (src/lib/json.c:145): in parseNum
+	src: '-1.38e3 ]' | off: 32 | size: 10
+Thu Mar  6 23:24:40 2025: DEBUG (src/lib/json.c:175): exiting parseNum
+	src: ' ]' | off: 39 | size: 10
+	res (count == 1):
+		{ type: 4, off: 39, len: 7, size: 1 }
+	pinfo: { status: 0, line: 3, col: 10, off: 39, tab: 1 }
+Thu Mar  6 23:24:40 2025: DEBUG (src/lib/json.c:449): exiting parseArr
+	src: '' | off: 79 | size: 40
+	res (count == 4):
+		{ type: 2, off: 0, len: 3, size: 4 }
+		{ type: 3, off: 3, len: 7, size: 1 }
+		{ type: 3, off: 15, len: 10, size: 1 }
+		{ type: 4, off: 39, len: 7, size: 1 }
+	pinfo: { status: 0, line: 3, col: 50, off: 79, tab: 1 }
+Assertion (file build/tests_src_out/test_json_read.c, line 145) failed (7 operator_eq 3)
+
+Failure
+
+========================================
+	Test test_memory.c
+
+Success
+
+========================================
+	Conclusions
+
+1 out of
+ 4 tests failed
+
+========================================
+	Test test_http.c
+
+Success
+
+========================================
+	Test boilerplate_test.c
+
+Success
+
+========================================
+	Test test_json_read.c
+
+
+Thu Mar  6 23:26:03 2025: DEBUG (src/lib/json.c:474): STARTING CALL
+	src: 'This is not vali' | off: 0 | size: 23
+
+Thu Mar  6 23:26:03 2025: DEBUG (src/lib/json.c:474): STARTING CALL
+	src: '[ "I have an unt' | off: 1 | size: 34
+Thu Mar  6 23:26:03 2025: DEBUG (src/lib/json.c:398): in parseArr
+	src: ' "I have an unte' | off: 1 | size: 33
+Thu Mar  6 23:26:03 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"I have an unter' | off: 2 | size: 32
+Thu Mar  6 23:26:03 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'I have an unterm' | off: 3 | size: 31
+Thu Mar  6 23:26:03 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ' | off: 32 | size: 31
+	res (count == 1):
+		{ type: 3, off: 3, len: 28, size: 1 }
+	pinfo: { status: 0, line: 1, col: 32, off: 32, tab: 1 }
+
+Thu Mar  6 23:26:03 2025: DEBUG (src/lib/json.c:474): STARTING CALL
+	src: '{ "I also": "hav' | off: 65 | size: 42
+Thu Mar  6 23:26:03 2025: DEBUG (src/lib/json.c:285): in parseObj
+	src: ' "I also": "have' | off: 1 | size: 41
+Thu Mar  6 23:26:03 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'I also": "have a' | off: 3 | size: 39
+Thu Mar  6 23:26:03 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ': "have an unter' | off: 10 | size: 39
+	res (count == 1):
+		{ type: 3, off: 3, len: 6, size: 1 }
+	pinfo: { status: 0, line: 1, col: 9, off: 10, tab: 1 }
+Thu Mar  6 23:26:03 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"have an untermi' | off: 12 | size: 30
+Thu Mar  6 23:26:03 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'have an untermin' | off: 13 | size: 29
+Thu Mar  6 23:26:03 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ' | off: 40 | size: 29
+	res (count == 1):
+		{ type: 3, off: 13, len: 26, size: 1 }
+	pinfo: { status: 0, line: 1, col: 38, off: 40, tab: 1 }
+
+Thu Mar  6 23:26:03 2025: DEBUG (src/lib/json.c:474): STARTING CALL
+	src: '[ "This is valid' | off: 81 | size: 25
+Thu Mar  6 23:26:03 2025: DEBUG (src/lib/json.c:398): in parseArr
+	src: ' "This is valid ' | off: 1 | size: 24
+Thu Mar  6 23:26:03 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"This is valid j' | off: 2 | size: 23
+Thu Mar  6 23:26:03 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'This is valid js' | off: 3 | size: 22
+Thu Mar  6 23:26:03 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ]' | off: 22 | size: 22
+	res (count == 1):
+		{ type: 3, off: 3, len: 18, size: 1 }
+	pinfo: { status: 0, line: 1, col: 22, off: 22, tab: 1 }
+Thu Mar  6 23:26:03 2025: DEBUG (src/lib/json.c:449): exiting parseArr
+	src: '' | off: 46 | size: 24
+	res (count == 2):
+		{ type: 2, off: 0, len: 1, size: 2 }
+		{ type: 3, off: 3, len: 18, size: 1 }
+	pinfo: { status: 0, line: 1, col: 46, off: 46, tab: 1 }
+On index 0
+On index 1
+On index 2
+
+Thu Mar  6 23:26:03 2025: DEBUG (src/lib/json.c:474): STARTING CALL
+	src: '{ "This is": "al' | off: 46 | size: 33
+Thu Mar  6 23:26:03 2025: DEBUG (src/lib/json.c:285): in parseObj
+	src: ' "This is": "als' | off: 1 | size: 32
+Thu Mar  6 23:26:03 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'This is": "also ' | off: 3 | size: 30
+Thu Mar  6 23:26:03 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ': "also valid js' | off: 11 | size: 30
+	res (count == 1):
+		{ type: 3, off: 3, len: 7, size: 1 }
+	pinfo: { status: 0, line: 1, col: 10, off: 11, tab: 1 }
+Thu Mar  6 23:26:03 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"also valid json' | off: 13 | size: 20
+Thu Mar  6 23:26:03 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'also valid json"' | off: 14 | size: 19
+Thu Mar  6 23:26:03 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' }' | off: 30 | size: 19
+	res (count == 1):
+		{ type: 3, off: 14, len: 15, size: 1 }
+	pinfo: { status: 0, line: 1, col: 28, off: 30, tab: 1 }
+Thu Mar  6 23:26:03 2025: DEBUG (src/lib/json.c:368): exiting parseObj
+	src: '' | off: 62 | size: 32
+	res (count == 3):
+		{ type: 1, off: 0, len: 1, size: 3 }
+		{ type: 8, off: 3, len: 7, size: 2 }
+		{ type: 3, off: 14, len: 15, size: 1 }
+	pinfo: { status: 0, line: 1, col: 60, off: 62, tab: 1 }
+On index 0
+On index 1
+On index 2
+On index 3
+
+Thu Mar  6 23:26:03 2025: DEBUG (src/lib/json.c:474): STARTING CALL
+	src: '  
+ {	"This is":' | off: 62 | size: 42
+Thu Mar  6 23:26:03 2025: DEBUG (src/lib/json.c:285): in parseObj
+	src: '	"This is": 
+"a' | off: 5 | size: 37
+Thu Mar  6 23:26:03 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'This is": 
+"als' | off: 7 | size: 35
+Thu Mar  6 23:26:03 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ': 
+"also valid ' | off: 15 | size: 35
+	res (count == 1):
+		{ type: 3, off: 7, len: 7, size: 1 }
+	pinfo: { status: 0, line: 2, col: 12, off: 15, tab: 1 }
+Thu Mar  6 23:26:03 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"also valid json' | off: 19 | size: 23
+Thu Mar  6 23:26:03 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'also valid json"' | off: 20 | size: 22
+Thu Mar  6 23:26:03 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: '  }  ' | off: 36 | size: 22
+	res (count == 1):
+		{ type: 3, off: 20, len: 15, size: 1 }
+	pinfo: { status: 0, line: 3, col: 18, off: 36, tab: 1 }
+Thu Mar  6 23:26:03 2025: DEBUG (src/lib/json.c:368): exiting parseObj
+	src: '  ' | off: 72 | size: 37
+	res (count == 3):
+		{ type: 1, off: 4, len: 1, size: 3 }
+		{ type: 8, off: 7, len: 7, size: 2 }
+		{ type: 3, off: 20, len: 15, size: 1 }
+	pinfo: { status: 0, line: 3, col: 54, off: 72, tab: 1 }
+On index 0
+On index 1
+On index 2
+On index 3
+
+Thu Mar  6 23:26:03 2025: DEBUG (src/lib/json.c:474): STARTING CALL
+	src: '[ "This is", 
+"v' | off: 72 | size: 41
+Thu Mar  6 23:26:03 2025: DEBUG (src/lib/json.c:398): in parseArr
+	src: ' "This is", 
+"va' | off: 1 | size: 40
+Thu Mar  6 23:26:03 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"This is", 
+"val' | off: 2 | size: 39
+Thu Mar  6 23:26:03 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'This is", 
+"vali' | off: 3 | size: 38
+Thu Mar  6 23:26:03 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ', 
+"valid json",' | off: 11 | size: 38
+	res (count == 1):
+		{ type: 3, off: 3, len: 7, size: 1 }
+	pinfo: { status: 0, line: 1, col: 11, off: 11, tab: 1 }
+Thu Mar  6 23:26:03 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '"valid json", 
+' | off: 14 | size: 27
+Thu Mar  6 23:26:03 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'valid json", 
+	' | off: 15 | size: 26
+Thu Mar  6 23:26:03 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ', 
+	-1.38e3 ]' | off: 26 | size: 26
+	res (count == 1):
+		{ type: 3, off: 15, len: 10, size: 1 }
+	pinfo: { status: 0, line: 2, col: 13, off: 26, tab: 1 }
+Thu Mar  6 23:26:03 2025: DEBUG (src/lib/json.c:192): in parseVal
+	src: '-1.38e3 ]' | off: 31 | size: 10
+Thu Mar  6 23:26:03 2025: DEBUG (src/lib/json.c:145): in parseNum
+	src: '-1.38e3 ]' | off: 32 | size: 10
+Thu Mar  6 23:26:03 2025: DEBUG (src/lib/json.c:175): exiting parseNum
+	src: ' ]' | off: 39 | size: 10
+	res (count == 1):
+		{ type: 4, off: 39, len: 7, size: 1 }
+	pinfo: { status: 0, line: 3, col: 10, off: 39, tab: 1 }
+Thu Mar  6 23:26:03 2025: DEBUG (src/lib/json.c:449): exiting parseArr
+	src: '' | off: 79 | size: 40
+	res (count == 4):
+		{ type: 2, off: 0, len: 3, size: 4 }
+		{ type: 3, off: 3, len: 7, size: 1 }
+		{ type: 3, off: 15, len: 10, size: 1 }
+		{ type: 4, off: 39, len: 7, size: 1 }
+	pinfo: { status: 0, line: 3, col: 50, off: 79, tab: 1 }
+On index 0
+On index 1
+On index 2
+On index 3
+Assertion (file build/tests_src_out/test_json_read.c, line 154) failed (39 operator_eq 31)
+
+Failure
+
+========================================
+	Test test_memory.c
+
+Success
+
+========================================
+	Conclusions
+
+1 out of
+ 4 tests failed
+
+========================================
+	Test test_http.c
+
+Success
+
+========================================
+	Test boilerplate_test.c
+
+Success
+
+========================================
+	Test test_json_read.c
+
+
+Thu Mar  6 23:27:19 2025: DEBUG (src/lib/json.c:476): STARTING CALL
+	src: 'This is not vali' | off: 0 | size: 23
+
+Thu Mar  6 23:27:19 2025: DEBUG (src/lib/json.c:476): STARTING CALL
+	src: '[ "I have an unt' | off: 1 | size: 34
+Thu Mar  6 23:27:19 2025: DEBUG (src/lib/json.c:400): in parseArr
+	src: ' "I have an unte' | off: 1 | size: 33
+Thu Mar  6 23:27:19 2025: DEBUG (src/lib/json.c:194): in parseVal
+	src: '"I have an unter' | off: 2 | size: 32
+Thu Mar  6 23:27:19 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'I have an unterm' | off: 3 | size: 31
+Thu Mar  6 23:27:19 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ' | off: 32 | size: 31
+	res (count == 1):
+		{ type: 3, off: 3, len: 28, size: 1 }
+	pinfo: { status: 0, line: 1, col: 32, off: 32, tab: 1 }
+
+Thu Mar  6 23:27:19 2025: DEBUG (src/lib/json.c:476): STARTING CALL
+	src: '{ "I also": "hav' | off: 65 | size: 42
+Thu Mar  6 23:27:19 2025: DEBUG (src/lib/json.c:287): in parseObj
+	src: ' "I also": "have' | off: 1 | size: 41
+Thu Mar  6 23:27:19 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'I also": "have a' | off: 3 | size: 39
+Thu Mar  6 23:27:19 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ': "have an unter' | off: 10 | size: 39
+	res (count == 1):
+		{ type: 3, off: 3, len: 6, size: 1 }
+	pinfo: { status: 0, line: 1, col: 9, off: 10, tab: 1 }
+Thu Mar  6 23:27:19 2025: DEBUG (src/lib/json.c:194): in parseVal
+	src: '"have an untermi' | off: 12 | size: 30
+Thu Mar  6 23:27:19 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'have an untermin' | off: 13 | size: 29
+Thu Mar  6 23:27:19 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ' | off: 40 | size: 29
+	res (count == 1):
+		{ type: 3, off: 13, len: 26, size: 1 }
+	pinfo: { status: 0, line: 1, col: 38, off: 40, tab: 1 }
+
+Thu Mar  6 23:27:19 2025: DEBUG (src/lib/json.c:476): STARTING CALL
+	src: '[ "This is valid' | off: 81 | size: 25
+Thu Mar  6 23:27:19 2025: DEBUG (src/lib/json.c:400): in parseArr
+	src: ' "This is valid ' | off: 1 | size: 24
+Thu Mar  6 23:27:19 2025: DEBUG (src/lib/json.c:194): in parseVal
+	src: '"This is valid j' | off: 2 | size: 23
+Thu Mar  6 23:27:19 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'This is valid js' | off: 3 | size: 22
+Thu Mar  6 23:27:19 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' ]' | off: 22 | size: 22
+	res (count == 1):
+		{ type: 3, off: 3, len: 18, size: 1 }
+	pinfo: { status: 0, line: 1, col: 22, off: 22, tab: 1 }
+Thu Mar  6 23:27:19 2025: DEBUG (src/lib/json.c:451): exiting parseArr
+	src: '' | off: 46 | size: 24
+	res (count == 2):
+		{ type: 2, off: 0, len: 1, size: 2 }
+		{ type: 3, off: 3, len: 18, size: 1 }
+	pinfo: { status: 0, line: 1, col: 46, off: 46, tab: 1 }
+On index 0
+On index 1
+On index 2
+
+Thu Mar  6 23:27:19 2025: DEBUG (src/lib/json.c:476): STARTING CALL
+	src: '{ "This is": "al' | off: 46 | size: 33
+Thu Mar  6 23:27:19 2025: DEBUG (src/lib/json.c:287): in parseObj
+	src: ' "This is": "als' | off: 1 | size: 32
+Thu Mar  6 23:27:19 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'This is": "also ' | off: 3 | size: 30
+Thu Mar  6 23:27:19 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ': "also valid js' | off: 11 | size: 30
+	res (count == 1):
+		{ type: 3, off: 3, len: 7, size: 1 }
+	pinfo: { status: 0, line: 1, col: 10, off: 11, tab: 1 }
+Thu Mar  6 23:27:19 2025: DEBUG (src/lib/json.c:194): in parseVal
+	src: '"also valid json' | off: 13 | size: 20
+Thu Mar  6 23:27:19 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'also valid json"' | off: 14 | size: 19
+Thu Mar  6 23:27:19 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ' }' | off: 30 | size: 19
+	res (count == 1):
+		{ type: 3, off: 14, len: 15, size: 1 }
+	pinfo: { status: 0, line: 1, col: 28, off: 30, tab: 1 }
+Thu Mar  6 23:27:19 2025: DEBUG (src/lib/json.c:370): exiting parseObj
+	src: '' | off: 62 | size: 32
+	res (count == 3):
+		{ type: 1, off: 0, len: 1, size: 3 }
+		{ type: 8, off: 3, len: 7, size: 2 }
+		{ type: 3, off: 14, len: 15, size: 1 }
+	pinfo: { status: 0, line: 1, col: 60, off: 62, tab: 1 }
+On index 0
+On index 1
+On index 2
+On index 3
+
+Thu Mar  6 23:27:19 2025: DEBUG (src/lib/json.c:476): STARTING CALL
+	src: '  
+ {	"This is":' | off: 62 | size: 42
+Thu Mar  6 23:27:19 2025: DEBUG (src/lib/json.c:287): in parseObj
+	src: '	"This is": 
+"a' | off: 5 | size: 37
+Thu Mar  6 23:27:19 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'This is": 
+"als' | off: 7 | size: 35
+Thu Mar  6 23:27:19 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ': 
+"also valid ' | off: 15 | size: 35
+	res (count == 1):
+		{ type: 3, off: 7, len: 7, size: 1 }
+	pinfo: { status: 0, line: 2, col: 12, off: 15, tab: 1 }
+Thu Mar  6 23:27:19 2025: DEBUG (src/lib/json.c:194): in parseVal
+	src: '"also valid json' | off: 19 | size: 23
+Thu Mar  6 23:27:19 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'also valid json"' | off: 20 | size: 22
+Thu Mar  6 23:27:19 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: '  }  ' | off: 36 | size: 22
+	res (count == 1):
+		{ type: 3, off: 20, len: 15, size: 1 }
+	pinfo: { status: 0, line: 3, col: 18, off: 36, tab: 1 }
+Thu Mar  6 23:27:19 2025: DEBUG (src/lib/json.c:370): exiting parseObj
+	src: '  ' | off: 72 | size: 37
+	res (count == 3):
+		{ type: 1, off: 4, len: 1, size: 3 }
+		{ type: 8, off: 7, len: 7, size: 2 }
+		{ type: 3, off: 20, len: 15, size: 1 }
+	pinfo: { status: 0, line: 3, col: 54, off: 72, tab: 1 }
+On index 0
+On index 1
+On index 2
+On index 3
+
+Thu Mar  6 23:27:19 2025: DEBUG (src/lib/json.c:476): STARTING CALL
+	src: '[ "This is", 
+"v' | off: 72 | size: 41
+Thu Mar  6 23:27:19 2025: DEBUG (src/lib/json.c:400): in parseArr
+	src: ' "This is", 
+"va' | off: 1 | size: 40
+Thu Mar  6 23:27:19 2025: DEBUG (src/lib/json.c:194): in parseVal
+	src: '"This is", 
+"val' | off: 2 | size: 39
+Thu Mar  6 23:27:19 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'This is", 
+"vali' | off: 3 | size: 38
+Thu Mar  6 23:27:19 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ', 
+"valid json",' | off: 11 | size: 38
+	res (count == 1):
+		{ type: 3, off: 3, len: 7, size: 1 }
+	pinfo: { status: 0, line: 1, col: 11, off: 11, tab: 1 }
+Thu Mar  6 23:27:19 2025: DEBUG (src/lib/json.c:194): in parseVal
+	src: '"valid json", 
+' | off: 14 | size: 27
+Thu Mar  6 23:27:19 2025: DEBUG (src/lib/json.c:93): in parseStr
+	src: 'valid json", 
+	' | off: 15 | size: 26
+Thu Mar  6 23:27:19 2025: DEBUG (src/lib/json.c:127): exiting parseStr
+	src: ', 
+	-1.38e3 ]' | off: 26 | size: 26
+	res (count == 1):
+		{ type: 3, off: 15, len: 10, size: 1 }
+	pinfo: { status: 0, line: 2, col: 13, off: 26, tab: 1 }
+Thu Mar  6 23:27:19 2025: DEBUG (src/lib/json.c:194): in parseVal
+	src: '-1.38e3 ]' | off: 31 | size: 10
+Thu Mar  6 23:27:19 2025: DEBUG (src/lib/json.c:145): in parseNum
+	src: '-1.38e3 ]' | off: 32 | size: 10
+Thu Mar  6 23:27:19 2025: DEBUG (src/lib/json.c:177): exiting parseNum
+	src: ' ]' | off: 39 | size: 10
+	res (count == 1):
+		{ type: 4, off: 32, len: 7, size: 1 }
+	pinfo: { status: 0, line: 3, col: 10, off: 39, tab: 1 }
+Thu Mar  6 23:27:19 2025: DEBUG (src/lib/json.c:451): exiting parseArr
+	src: '' | off: 79 | size: 40
+	res (count == 4):
+		{ type: 2, off: 0, len: 3, size: 4 }
+		{ type: 3, off: 3, len: 7, size: 1 }
+		{ type: 3, off: 15, len: 10, size: 1 }
+		{ type: 4, off: 32, len: 7, size: 1 }
+	pinfo: { status: 0, line: 3, col: 50, off: 79, tab: 1 }
+On index 0
+On index 1
+On index 2
+On index 3
+Assertion (file build/tests_src_out/test_json_read.c, line 154) failed (32 operator_eq 31)
+
+Failure
+
+========================================
+	Test test_memory.c
+
+Success
+
+========================================
+	Conclusions
+
+1 out of
+ 4 tests failed
+
+========================================
+	Test test_http.c
+
+Success
+
+========================================
+	Test boilerplate_test.c
+
+Success
+
+========================================
+	Test test_json_read.c
+
+Success
+
+========================================
+	Test test_memory.c
+
+Success
+
+========================================
+	Conclusions
+
+4 test(s) succeeded
+
+
+========================================
+	Test test_http.c
+
+Success
+
+========================================
+	Test boilerplate_test.c
+
+Success
+
+========================================
+	Test test_json_read.c
+
+Success
+
+========================================
+	Test test_memory.c
+
+Success
+
+========================================
+	Conclusions
+
+4 test(s) succeeded
+
+
+========================================
+	Test test_http.c
+
+Success
+
+========================================
+	Test boilerplate_test.c
+
+Success
+
+========================================
+	Test test_json_read.c
+
+Success
+
+========================================
+	Test test_memory.c
+
+Success
+
+========================================
+	Conclusions
+
+4 test(s) succeeded
+
+
+========================================
+	Test test_http.c
+
+Success
+
+========================================
+	Test boilerplate_test.c
+
+Success
+
+========================================
+	Test test_json_read.c
+
+Success
+
+========================================
+	Test test_memory.c
+
+Success
+
+========================================
+	Conclusions
+
+4 test(s) succeeded
+
