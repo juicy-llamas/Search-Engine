@@ -1,0 +1,4 @@
+build/*
+test_logs/*
+failed_tests/*
+app
